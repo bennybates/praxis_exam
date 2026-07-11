@@ -1,0 +1,2655 @@
+<!DOCTYPE html>
+<!-- saved from url=(0086)file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#terminology -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SLP Praxis: Neuroanatomy Study Guide</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+  :root {
+    --ink: #1a1a2e;
+    --paper: #faf8f5;
+    --accent1: #7b4f9e;   /* purple - neurology */
+    --accent2: #2d6fa3;   /* blue - speech */
+    --accent3: #2a7a4b;   /* green - language */
+    --accent4: #c47d0a;   /* gold - high yield */
+    --accent5: #b83232;   /* red - professional */
+    --light1: #f0e8f8;
+    --light2: #e3eef8;
+    --light3: #e3f4eb;
+    --light4: #fdf3dd;
+    --light5: #fce8e8;
+    --border: #e0dbd4;
+    --muted: #6b6661;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: var(--ink);
+    color: white;
+    padding: 56px 48px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 80% 50%, #7b4f9e44, transparent 60%),
+                radial-gradient(ellipse at 20% 80%, #2d6fa322, transparent 55%);
+  }
+  .hero-inner { position: relative; max-width: 960px; margin: 0 auto; }
+  .hero-eyebrow {
+    font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase;
+    color: #a78bca; margin-bottom: 12px;
+  }
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.1; margin-bottom: 16px;
+  }
+  .hero h1 span { color: #c4a8e8; font-style: italic; }
+  .hero-sub { color: #b0afc0; font-size: 16px; max-width: 560px; }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .pill {
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 20px; padding: 6px 16px; font-size: 12px; font-weight: 500;
+    color: #d5d4e0; letter-spacing: 0.5px;
+    cursor: pointer; transition: background 0.2s;
+  }
+  .pill:hover { background: rgba(255,255,255,0.2); }
+
+  /* ─── NAV ─── */
+  .toc {
+    background: white; border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 0 32px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .toc-inner { display: inline-flex; gap: 0; max-width: 960px; }
+  .toc a {
+    display: inline-block;
+    padding: 14px 18px;
+    font-size: 12.5px; font-weight: 500;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+  }
+  .toc a:hover { color: var(--ink); border-bottom-color: var(--accent1); }
+
+  /* ─── LAYOUT ─── */
+  .page { max-width: 960px; margin: 0 auto; padding: 48px 32px 80px; }
+
+  /* ─── SECTION ─── */
+  .section { margin-bottom: 64px; }
+  .section-header {
+    display: flex; align-items: center; gap: 14px;
+    padding: 18px 24px; border-radius: 12px 12px 0 0;
+    margin-bottom: 0;
+  }
+  .section-icon { font-size: 26px; flex-shrink: 0; }
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.55rem; font-weight: 400;
+  }
+  .section-sub { font-size: 13px; opacity: 0.75; margin-top: 2px; }
+
+  .section-body {
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    padding: 28px;
+    background: white;
+  }
+
+  /* color variants */
+  .s-purple .section-header { background: var(--light1); color: var(--accent1); }
+  .s-blue   .section-header { background: var(--light2); color: var(--accent2); }
+  .s-green  .section-header { background: var(--light3); color: var(--accent3); }
+  .s-gold   .section-header { background: var(--light4); color: var(--accent4); }
+  .s-red    .section-header { background: var(--light5); color: var(--accent5); }
+
+  /* ─── CARDS ─── */
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .card {
+    border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px;
+    background: var(--paper);
+  }
+  .card-title {
+    font-weight: 600; font-size: 13.5px; margin-bottom: 8px;
+    text-transform: uppercase; letter-spacing: 0.5px;
+  }
+  .card ul { padding-left: 16px; }
+  .card li { margin-bottom: 4px; font-size: 13.5px; }
+
+  /* ─── TABLE ─── */
+  .tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 16px 0; }
+  .tbl th {
+    background: var(--ink); color: white;
+    padding: 10px 14px; text-align: left; font-weight: 500; font-size: 12px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+  .tbl td { padding: 9px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .tbl tr:last-child td { border-bottom: none; }
+  .tbl tr:nth-child(even) td { background: #f9f7f5; }
+  .tbl th:first-child { border-radius: 6px 0 0 0; }
+  .tbl th:last-child  { border-radius: 0 6px 0 0; }
+
+  /* ─── CALLOUTS ─── */
+  .callout {
+    border-left: 4px solid; border-radius: 0 8px 8px 0;
+    padding: 14px 18px; margin: 16px 0; font-size: 14px;
+  }
+  .callout-purple { border-color: var(--accent1); background: var(--light1); }
+  .callout-blue   { border-color: var(--accent2); background: var(--light2); }
+  .callout-green  { border-color: var(--accent3); background: var(--light3); }
+  .callout-gold   { border-color: var(--accent4); background: var(--light4); }
+  .callout-red    { border-color: var(--accent5); background: var(--light5); }
+
+  .callout strong { display: block; margin-bottom: 4px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* ─── PILLS & TAGS ─── */
+  .tag {
+    display: inline-block; padding: 2px 10px; border-radius: 12px;
+    font-size: 11.5px; font-weight: 600; margin: 2px;
+  }
+  .tag-purple { background: var(--light1); color: var(--accent1); }
+  .tag-blue   { background: var(--light2); color: var(--accent2); }
+  .tag-green  { background: var(--light3); color: var(--accent3); }
+  .tag-gold   { background: var(--light4); color: var(--accent4); }
+  .tag-red    { background: var(--light5); color: var(--accent5); }
+
+  /* ─── DIVIDER ─── */
+  h3 {
+    font-family: 'DM Serif Display', serif; font-weight: 400;
+    font-size: 1.15rem; margin: 28px 0 12px;
+    padding-bottom: 6px; border-bottom: 1px solid var(--border);
+  }
+  h4 { font-size: 14px; font-weight: 600; margin: 16px 0 6px; color: var(--ink); }
+  p  { margin-bottom: 10px; font-size: 14px; }
+
+  ul, ol { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 4px; font-size: 14px; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+
+  @media (max-width: 640px) {
+    .two-col, .three-col { grid-template-columns: 1fr; }
+    .hero { padding: 32px 20px; }
+    .page { padding: 28px 16px 60px; }
+  }
+
+  /* ─── BRAIN LOBE VISUAL ─── */
+  .lobe-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; }
+  .lobe {
+    border-radius: 10px; padding: 16px 18px; border: 2px solid;
+  }
+  .lobe-frontal  { border-color: #e8c84a; background: #fffbea; }
+  .lobe-parietal { border-color: #78cba0; background: #edfaf3; }
+  .lobe-temporal { border-color: #f07e6e; background: #fff0ee; }
+  .lobe-occipital{ border-color: #8bb3e8; background: #edf3ff; }
+  .lobe h4 { font-size: 13px; letter-spacing: 0.5px; text-transform: uppercase; margin: 0 0 8px; }
+
+  /* ─── ARTERY BADGE ─── */
+  .artery-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--ink); color: white;
+    border-radius: 8px; padding: 8px 14px; margin: 6px 4px;
+    font-size: 13px; font-weight: 500;
+  }
+
+  /* ─── MINI QUIZ ─── */
+  .quiz-box {
+    background: var(--ink); color: white;
+    border-radius: 12px; padding: 22px 26px; margin-top: 24px;
+  }
+  .quiz-box h4 { color: #c4a8e8; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 14px; }
+  .quiz-q { margin-bottom: 14px; font-size: 14px; line-height: 1.5; }
+  .quiz-q .q-label { color: #a78bca; font-weight: 600; font-size: 12px; display: block; }
+  details summary { cursor: pointer; color: #a78bca; font-size: 12.5px; margin-top: 4px; }
+  details[open] p { color: #d5d4e0; font-size: 13.5px; margin-top: 6px; }
+
+  /* ─── MNEMONICS ─── */
+  .mnemonic {
+    font-family: 'DM Serif Display', serif; font-style: italic;
+    font-size: 1.1rem; color: var(--accent1);
+    background: var(--light1); border-radius: 8px; padding: 12px 18px; margin: 10px 0;
+    display: inline-block;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--ink); color: #8886a0;
+    text-align: center; padding: 28px 20px;
+    font-size: 12.5px;
+  }
+  footer span { color: #c4a8e8; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">🧠 SLP Praxis Exam Prep — Neurology Foundations Module</div>
+    <h1>Neuroanatomy &amp;<br><span>Neurophysiology</span><br>Study Guide</h1>
+    <p class="hero-sub">Comprehensive notes integrating lecture slides, Blumenfeld's textbook, and clinical applications for the Praxis in Speech-Language Pathology.</p>
+    <div class="pill-row">
+      <span class="pill">Gross Anatomy</span>
+      <span class="pill">Vascular Supply</span>
+      <span class="pill">Meninges &amp; CSF</span>
+      <span class="pill">Neurons &amp; Glia</span>
+      <span class="pill">Motor Pathways</span>
+      <span class="pill">Higher Cortical Function</span>
+      <span class="pill">Clinical Correlates</span>
+    </div>
+  </div>
+</div>
+
+<!-- TOC NAV -->
+<nav class="toc">
+  <div class="toc-inner">
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#ns-overview">NS Overview</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#terminology">Terminology</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#cortex">Cortex &amp; Lobes</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#subcortical">Subcortical</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#ventricles">Ventricles &amp; CSF</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#meninges">Meninges</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#neurons">Neurons &amp; Glia</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#vascular">Vascular</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#motor-sensory">Motor/Sensory</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#higher">Higher Function</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#development">Development</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#cranial-nerves">Cranial Nerves</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#pathways-deep">Pathways Deep Dive</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#thalamus">Thalamus</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#motor-control">Motor Control &amp; Dysarthria</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#language-brain">Language &amp; the Brain</a>
+    <a href="file:///Users/michele/Downloads/SLP_Praxis_Neuroanatomy_Study_Guide_1.html#neuroplasticity">Neuroplasticity &amp; Tx</a>
+  </div>
+</nav>
+
+<div class="page">
+
+<!-- ══════════════════════════════════════════
+     SECTION 1: NERVOUS SYSTEM OVERVIEW
+═══════════════════════════════════════════ -->
+<div class="section s-purple" id="ns-overview">
+  <div class="section-header">
+    <div class="section-icon">🧩</div>
+    <div>
+      <div class="section-title">Nervous System Overview</div>
+      <div class="section-sub">CNS vs PNS · Major Subdivisions · Basic Functions</div>
+    </div>
+  </div>
+  <div class="section-body">
+    <p>The nervous system is a complex information-processing system. It consumes <strong>20% of the body's oxygen and glucose</strong> despite comprising only ~2% of body mass. Made up of neurons and glial cells (~180 billion total cells).</p>
+
+    <h3>CNS vs PNS</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent1)">Central Nervous System (CNS)</div>
+        <ul>
+          <li><strong>Brain</strong> — Cerebrum, Cerebellum, Brainstem</li>
+          <li><strong>Spinal Cord</strong></li>
+          <li>Enclosed in bone (skull + vertebrae)</li>
+          <li>Protected by meninges and CSF</li>
+          <li>Blood-Brain Barrier (BBB)</li>
+          <li>Neurons <em>cannot</em> regenerate; cortical remapping is possible</li>
+          <li>Develops from the <strong>neural tube</strong></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">Peripheral Nervous System (PNS)</div>
+        <ul>
+          <li><strong>12 pairs cranial nerves</strong> — exit through foramina in skull; can be sensory, motor, or mixed</li>
+          <li><strong>31 pairs spinal nerves</strong> — all mixed; ventral roots = motor, dorsal roots = sensory</li>
+          <li>Develops from <strong>neural crest cells</strong></li>
+          <li>Can regenerate (unlike CNS)</li>
+          <li>Somatic &amp; Autonomic subdivisions</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Three Major Brain Structures</h3>
+    <table class="tbl">
+      <tbody><tr><th>Structure</th><th>Key Functions</th><th>Clinical Relevance</th></tr>
+      <tr><td><strong>Cerebrum</strong></td><td>Thinking, sensing, moving; language; memory</td><td>Stroke, aphasia, epilepsy</td></tr>
+      <tr><td><strong>Cerebellum</strong></td><td>Balance, coordination, motor learning; speech articulation</td><td>Ataxic dysarthria</td></tr>
+      <tr><td><strong>Brainstem</strong> (Midbrain / Pons / Medulla)</td><td>Regulates breathing, heart rate, blood pressure, reflexes, aspects of swallowing</td><td>Dysphagia, dysarthria, cranial nerve deficits</td></tr>
+    </tbody></table>
+
+    <h3>PNS Subdivisions</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Somatic NS (Conscious)</div>
+        <ul>
+          <li>Voluntary muscle control</li>
+          <li>Conscious sensation (touch, pain, temperature)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Autonomic NS (Unconscious)</div>
+        <ul>
+          <li><strong>Sympathetic</strong> — "Fight or flight"; dilates pupils, increases HR/RR, reduces digestion</li>
+          <li><strong>Parasympathetic</strong> — "Rest and digest"; constricts pupils, decreases HR/RR, increases digestion, increases saliva</li>
+          <li>Work together to maintain <em>homeostasis</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout callout-gold">
+      <strong>🎯 Praxis High-Yield</strong>
+      The parasympathetic system <strong>increases salivation</strong> — relevant for dry mouth (xerostomia) in patients with dysphagia. The sympathetic system <strong>reduces saliva</strong>. Many medications used by SLP patients (antidepressants, antihistamines) are anticholinergic and reduce salivation.
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 2: DIRECTIONAL TERMINOLOGY
+═══════════════════════════════════════════ -->
+<div class="section s-blue" id="terminology">
+  <div class="section-header">
+    <div class="section-icon">🗺️</div>
+    <div>
+      <div class="section-title">Directional Terminology &amp; Brain Sections</div>
+      <div class="section-sub">Neuraxis · Planes · Ipsilateral/Contralateral · Decussation</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Directional Terms</h3>
+    <table class="tbl">
+      <tbody><tr><th>Term</th><th>Meaning</th><th>Neuraxis Reference</th></tr>
+      <tr><td><strong>Rostral</strong></td><td>Toward nose/beak</td><td>Anterior in brain (above midbrain)</td></tr>
+      <tr><td><strong>Caudal</strong></td><td>Toward tail</td><td>Posterior in brain; inferior in spinal cord</td></tr>
+      <tr><td><strong>Dorsal</strong></td><td>Toward back</td><td>Superior in brain; posterior in spinal cord</td></tr>
+      <tr><td><strong>Ventral</strong></td><td>Toward belly</td><td>Inferior in brain; anterior in spinal cord</td></tr>
+      <tr><td><strong>Medial</strong></td><td>Toward midline</td><td>—</td></tr>
+      <tr><td><strong>Lateral</strong></td><td>Away from midline</td><td>—</td></tr>
+      <tr><td><strong>Proximal</strong></td><td>Closer to CNS</td><td>—</td></tr>
+      <tr><td><strong>Distal</strong></td><td>Farther from CNS</td><td>—</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-purple">
+      <strong>⚠️ The Flexure Caveat</strong>
+      Because humans evolved upright posture, the neuraxis <strong>bends ~90°</strong> at the midbrain–forebrain junction. <em>Above</em> the midbrain: anterior = rostral, superior = dorsal. <em>Below</em> the midbrain (spinal cord): anterior = ventral, superior = rostral.
+    </div>
+
+    <h3>Brain Sectioning Planes</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">Sagittal</div>
+        <p>Vertical cut into <strong>left and right</strong> halves.<br><em>Midsagittal</em> = divides at exact midline.</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Coronal (Frontal)</div>
+        <p>Vertical cut into <strong>front (rostral) and back (caudal)</strong> portions.</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Horizontal (Axial)</div>
+        <p>Horizontal cut into <strong>upper (dorsal) and lower (ventral)</strong> portions. Used in CT/MRI.</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Transverse</div>
+        <p>Diagonal to cross-plane at the <strong>curving brainstem</strong>.</p>
+      </div>
+    </div>
+
+    <h3>Critical Relational Terms</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Ipsilateral vs. Contralateral</div>
+        <ul>
+          <li><strong>Ipsilateral</strong> — same side as lesion</li>
+          <li><strong>Contralateral</strong> — opposite side of lesion</li>
+          <li>Most brain pathways <strong>cross (decussate)</strong> at midline</li>
+          <li>⭐ Left hemisphere controls/processes RIGHT side of body</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Afferent vs. Efferent</div>
+        <ul>
+          <li><strong>Afferent</strong> = sensory; carries info <em>toward</em> CNS</li>
+          <li><strong>Efferent</strong> = motor; carries impulses <em>away from</em> CNS to muscles</li>
+          <li><em>Mnemonic:</em> "SAME — Sensory Afferent, Motor Efferent"</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mnemonic">"SAME" — Sensory=Afferent, Motor=Efferent</div>
+
+    <h3>Inter- vs. Intra-</h3>
+    <ul>
+      <li><strong>Inter-</strong> = between (e.g., <em>inter</em>hemispheric pathway connects the two hemispheres)</li>
+      <li><strong>Intra-</strong> = within (e.g., <em>intra</em>hemispheric pathway connects structures within one hemisphere)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 3: CEREBRAL CORTEX & LOBES
+═══════════════════════════════════════════ -->
+<div class="section s-purple" id="cortex">
+  <div class="section-header">
+    <div class="section-icon">🧠</div>
+    <div>
+      <div class="section-title">Cerebral Cortex &amp; Lobes</div>
+      <div class="section-sub">Lobes · Gyri &amp; Sulci · Primary Areas · Homunculus · Language Areas</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Basic Organization</h3>
+    <div class="two-col">
+      <div>
+        <p>The cerebral cortex is the <strong>"thinking brain"</strong> (upstairs brain). It is convoluted — folded into ridges (<strong>gyri</strong>) and grooves (<strong>sulci/fissures</strong>) to maximize surface area.</p>
+        <h4>Key Sulci to Know:</h4>
+        <ul>
+          <li><strong>Central sulcus</strong> — divides frontal from parietal lobe; separates motor cortex (anterior) from sensory cortex (posterior)</li>
+          <li><strong>Sylvian fissure</strong> (lateral sulcus) — divides temporal lobe from frontal/parietal</li>
+          <li><strong>Parieto-occipital sulcus</strong> — separates parietal from occipital lobe</li>
+          <li><strong>Calcarine sulcus</strong> — primary visual cortex location</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Grey vs. White Matter</h4>
+        <div class="card" style="margin-bottom:10px">
+          <div class="card-title">Grey Matter</div>
+          Neuron and glial <strong>cell bodies</strong>. Responsible for information processing and function. Located in outer cortex and subcortical nuclei.
+        </div>
+        <div class="card">
+          <div class="card-title">White Matter</div>
+          <strong>Axons</strong> (myelinated). Responsible for signal transmission between areas. Located deep to cortex and in spinal cord.
+        </div>
+      </div>
+    </div>
+
+    <h3>The Four Lobes</h3>
+    <div class="lobe-grid">
+      <div class="lobe lobe-frontal">
+        <h4>🟡 FRONTAL LOBE</h4>
+        <strong>Primary Motor Cortex</strong> — precentral gyrus; controls voluntary movement (contralateral side)
+        <ul>
+          <li>Pre-motor area — planning of movement</li>
+          <li><strong>Broca's area</strong> — inferior frontal gyrus (IFG), pars triangularis/opercularis; speech production, sentence formation</li>
+          <li>Executive function: planning, problem-solving, decision-making</li>
+          <li>Emotional regulation; working memory; abstract reasoning</li>
+        </ul>
+        <div class="callout callout-gold" style="margin:10px 0 0; padding: 8px 12px;">
+          <strong>Lesion →</strong> Broca's aphasia (non-fluent), contralateral weakness, executive dysfunction
+        </div>
+      </div>
+      <div class="lobe lobe-parietal">
+        <h4>🟢 PARIETAL LOBE</h4>
+        <strong>Primary Somatosensory Cortex</strong> — postcentral gyrus; receives touch, pressure, pain, temperature from contralateral body
+        <ul>
+          <li>Spatial processing — knows where the body is in 3D space</li>
+          <li><strong>Supramarginal gyrus</strong> — involved in phonological processing</li>
+          <li><strong>Angular gyrus</strong> — reading, writing, cross-modal integration</li>
+          <li>Understanding dimensions</li>
+        </ul>
+        <div class="callout callout-green" style="margin:10px 0 0; padding: 8px 12px;">
+          <strong>Lesion →</strong> Hemispatial neglect (RH), sensory deficits, apraxia
+        </div>
+      </div>
+      <div class="lobe lobe-temporal">
+        <h4>🔴 TEMPORAL LOBE</h4>
+        <strong>Primary Auditory Cortex</strong> — Heschl's gyrus (transverse temporal gyrus); first cortical processing of sound
+        <ul>
+          <li><strong>Wernicke's area</strong> — posterior superior temporal gyrus (STG); language comprehension</li>
+          <li>Hearing, smell</li>
+          <li>RH temporal: rhythm and intonation of speech, interpreting facial expressions</li>
+          <li>Memory consolidation (hippocampus nearby)</li>
+        </ul>
+        <div class="callout callout-red" style="margin:10px 0 0; padding: 8px 12px;">
+          <strong>Lesion →</strong> Wernicke's aphasia (fluent), auditory agnosia, memory deficits
+        </div>
+      </div>
+      <div class="lobe lobe-occipital">
+        <h4>🔵 OCCIPITAL LOBE</h4>
+        <strong>Primary Visual Cortex</strong> — calcarine cortex; processes visual information from contralateral visual field
+        <ul>
+          <li>Visual association areas: object recognition, color, motion</li>
+          <li>Understanding dimensions and spatial layout</li>
+          <li>Right eye processed by left occipital; left eye by right occipital</li>
+        </ul>
+        <div class="callout callout-blue" style="margin:10px 0 0; padding: 8px 12px;">
+          <strong>Lesion →</strong> Visual field cuts (hemianopia), cortical blindness, visual agnosia
+        </div>
+      </div>
+    </div>
+
+    <h3>Primary vs. Association Areas</h3>
+    <table class="tbl">
+      <tbody><tr><th>Type</th><th>Function</th><th>Examples</th></tr>
+      <tr><td><strong>Primary Areas (×4)</strong></td><td>Receive direct sensory input OR send direct motor output</td><td>Primary motor (precentral), Primary sensory (postcentral), Primary auditory (Heschl's), Primary visual (calcarine)</td></tr>
+      <tr><td><strong>Unimodal Association</strong></td><td>Process one modality; physically near the primary area</td><td>Auditory association cortex (near Heschl's)</td></tr>
+      <tr><td><strong>Heteromodal Association</strong></td><td>Integrate multiple sensory/motor modalities</td><td>Wernicke's area, prefrontal cortex, angular gyrus</td></tr>
+    </tbody></table>
+
+    <h3>Topographic Maps (Somatotopy)</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Motor &amp; Sensory Homunculus</div>
+        <p>Both motor (precentral gyrus) and sensory (postcentral gyrus) cortices are <strong>somatotopically organized</strong> — the body is mapped in an orderly fashion. The size of the cortical representation reflects <strong>functional importance</strong>, not body size.</p>
+        <p>⭐ <strong>Face, lips, tongue, and hands</strong> have disproportionately large representation — critical for speech and fine motor tasks.</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Other Topographic Maps</div>
+        <ul>
+          <li><strong>Retinotopic</strong> — visual cortex: adjacent retinal spots → adjacent neurons</li>
+          <li><strong>Tonotopic</strong> — auditory cortex: frequency distribution follows basilar membrane organization (high frequency = basal, low = apical)</li>
+        </ul>
+        <p>All primary areas have this "topographic map" organization.</p>
+      </div>
+    </div>
+
+    <h3>Cortical Architecture</h3>
+    <p>Most cortex is <strong>neocortex</strong> — 6-layered structure. Deeper/older cortex (<strong>allocortex</strong>) has 3–4 layers and is involved in emotion, olfaction, motivation, and memory (limbic system). Brodmann's cytoarchitectural maps (1909) divide cortex into ~50 numbered areas still used today.</p>
+
+    <h3>Language Areas — SLP Priority</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent1)">Broca's Area (BA 44, 45)</div>
+        <ul>
+          <li>Inferior frontal gyrus — pars triangularis + opercularis</li>
+          <li>LH dominant for language production</li>
+          <li>Lesion → <strong>Broca's aphasia</strong>: non-fluent, effortful, good comprehension, poor repetition</li>
+          <li>Also involved in syntax and motor planning for speech</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">Wernicke's Area (BA 22)</div>
+        <ul>
+          <li>Posterior superior temporal gyrus</li>
+          <li>LH dominant for language comprehension</li>
+          <li>Lesion → <strong>Wernicke's aphasia</strong>: fluent but paraphasic, poor comprehension, poor repetition</li>
+          <li>Note: debate exists about exact boundaries</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout callout-purple">
+      <strong>🔗 Arcuate Fasciculus</strong>
+      The arcuate fasciculus is a white matter tract connecting Broca's and Wernicke's areas. Damage → <strong>conduction aphasia</strong>: fluent speech, good comprehension, <em>severely impaired repetition</em>.
+    </div>
+
+    <div class="quiz-box">
+      <h4>🎯 Quick Review Questions</h4>
+      <div class="quiz-q">
+        <span class="q-label">Q1.</span> Which gyrus contains the primary motor cortex?
+        <details><summary>Show answer</summary><p>Precentral gyrus (anterior to central sulcus)</p></details>
+      </div>
+      <div class="quiz-q">
+        <span class="q-label">Q2.</span> A patient can understand speech but produces only non-fluent, telegraphic output. Which area is likely damaged?
+        <details><summary>Show answer</summary><p>Broca's area (inferior frontal gyrus, left hemisphere)</p></details>
+      </div>
+      <div class="quiz-q">
+        <span class="q-label">Q3.</span> Where is primary auditory cortex located?
+        <details><summary>Show answer</summary><p>Heschl's gyrus (transverse temporal gyrus) in the superior temporal plane</p></details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 4: SUBCORTICAL STRUCTURES
+═══════════════════════════════════════════ -->
+<div class="section s-green" id="subcortical">
+  <div class="section-header">
+    <div class="section-icon">🌿</div>
+    <div>
+      <div class="section-title">Subcortical Structures &amp; Limbic System</div>
+      <div class="section-sub">Limbic System · Basal Ganglia · Brainstem · Cerebellum</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Limbic System — "The Feeling Brain"</h3>
+    <p>Phylogenetically ancient (allocortex). Regulates emotions, motivations, and survival behaviors. Works with cortex and brainstem to create emotional responses and motivate behaviors.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Thalamus</div>
+        <p><strong>Sensory &amp; motor relay station</strong> for the brain. Almost all sensory info (except olfaction) passes through the thalamus before reaching the cortex.</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Hypothalamus</div>
+        <p>Regulator of the <strong>endocrine system</strong>. Maintains homeostasis — controls sleep/wake cycle, body temperature, appetite, hormonal release.</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Amygdala</div>
+        <p>Small <strong>almond-shaped</strong> structure. Processes fear, anxiety, anger, sexual attraction, pleasure. Involved in social interpretations and emotional learning.</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Hippocampus</div>
+        <p><strong>Seahorse-shaped</strong>. Critical for converting <strong>short-term memory to long-term memory</strong>. Bilateral damage → profound anterograde amnesia.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-green">
+      <strong>📌 Clinical Note — Trauma-Informed Practice</strong>
+      The amygdala can trigger a fight/flight response (ANS via brainstem) when a threat is perceived — "flipping the lid" (Dan Siegel's hand model). A dysregulated limbic system from trauma can impair the cortex's capacity for reasoning and regulation. Relevant to SLP for treating clients with trauma histories.
+    </div>
+
+    <h3>Basal Ganglia</h3>
+    <p>A group of <strong>subcortical gray matter nuclei</strong>. Key structures: caudate, putamen (= striatum), globus pallidus, subthalamic nucleus, substantia nigra.</p>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Functions</div>
+        <ul>
+          <li>Reinforces actions leading to positive outcomes (reward system)</li>
+          <li>Habit/implicit learning formation</li>
+          <li>Motor control loops — movement <strong>facilitation</strong> and <strong>inhibition</strong></li>
+          <li>Key neurotransmitter: <strong>Dopamine</strong></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Clinical Correlates</div>
+        <ul>
+          <li><strong>Parkinson's disease</strong> — dopamine loss in substantia nigra → hypokinetic movement; rigidity, bradykinesia, resting tremor; <em>hypokinetic dysarthria</em></li>
+          <li><strong>Huntington's disease</strong> — striatal degeneration → hyperkinetic movement (chorea); <em>hyperkinetic dysarthria</em></li>
+          <li>Deep Brain Stimulation (DBS) used as treatment</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Cerebellum</h3>
+    <div class="two-col">
+      <div>
+        <ul>
+          <li>Helps maintain <strong>balance and posture</strong></li>
+          <li>Supports <strong>coordination of movements</strong> — including speech articulation</li>
+          <li>Supports <strong>motor learning</strong></li>
+          <li>Involved in higher-order cognitive functions</li>
+          <li>Does NOT project directly to periphery (unlike corticospinal tract)</li>
+          <li>Lesions: <strong>ataxic dysarthria</strong> — irregular articulatory breakdowns, scanning speech, excess/equal stress</li>
+        </ul>
+      </div>
+      <div class="callout callout-green" style="align-self:start">
+        <strong>⚠️ Cerebellar Lesions vs. Basal Ganglia Lesions</strong>
+        Cerebellar lesions → <em>ataxia</em> (poorly coordinated, irregular movement)<br>
+        Basal ganglia lesions → <em>hypokinetic or hyperkinetic</em> movement disorders<br>
+        These differ markedly from each other!
+      </div>
+    </div>
+
+    <h3>Brainstem</h3>
+    <p>Connection between cerebrum and body. Contains cranial nerve nuclei (CNs III–XII).</p>
+    <table class="tbl">
+      <tbody><tr><th>Part</th><th>Location</th><th>Key Functions</th><th>SLP Relevance</th></tr>
+      <tr><td><strong>Midbrain</strong></td><td>Most superior</td><td>Visual/auditory reflexes; eye movements (CNs III, IV); dopamine pathways</td><td>CN III palsy → ptosis</td></tr>
+      <tr><td><strong>Pons</strong></td><td>Middle</td><td>Sleep/arousal; respiration; relay station; CNs V, VI, VII, VIII</td><td>Facial nerve (VII) → Bell's palsy; CN VIII → hearing</td></tr>
+      <tr><td><strong>Medulla</strong></td><td>Most inferior</td><td>Breathing, heart rate, blood pressure, swallowing reflexes; CNs IX, X, XI, XII</td><td>Dysphagia, dysphonia (vagus); tongue movement (XII)</td></tr>
+    </tbody></table>
+    <div class="callout callout-green">
+      <strong>📌 Cranial Nerves for SLP (High Yield)</strong>
+      V (Trigeminal) — jaw movement, facial sensation | VII (Facial) — facial expression, taste ant 2/3 | IX (Glossopharyngeal) — taste post 1/3, gag | X (Vagus) — phonation, swallowing, palatal movement | XII (Hypoglossal) — tongue movement
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 5: VENTRICLES & CSF
+═══════════════════════════════════════════ -->
+<div class="section s-blue" id="ventricles">
+  <div class="section-header">
+    <div class="section-icon">💧</div>
+    <div>
+      <div class="section-title">Ventricles &amp; Cerebrospinal Fluid</div>
+      <div class="section-sub">Ventricular System · CSF Flow · Hydrocephalus</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Ventricular System</h3>
+    <p>The cavity of the neural tube develops into a network of communicating cavities = <strong>ventricles</strong>. All filled with CSF.</p>
+
+    <table class="tbl">
+      <tbody><tr><th>Ventricle</th><th>Location</th><th>Notes</th></tr>
+      <tr><td><strong>Two Lateral Ventricles</strong></td><td>Within each cerebral hemisphere</td><td>C-shaped; each has anterior (frontal), posterior (occipital), and inferior (temporal) horns</td></tr>
+      <tr><td><strong>Third Ventricle</strong></td><td>Between the two thalami (diencephalon)</td><td>Receives CSF from lateral ventricles via interventricular foramina (foramina of Monro)</td></tr>
+      <tr><td><strong>Cerebral Aqueduct</strong></td><td>Through midbrain</td><td>Connects 3rd to 4th ventricle (narrow — common blockage point)</td></tr>
+      <tr><td><strong>Fourth Ventricle</strong></td><td>Within pons/upper medulla</td><td>CSF exits to subarachnoid space or central canal of spinal cord</td></tr>
+    </tbody></table>
+
+    <h3>Cerebrospinal Fluid (CSF)</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Production &amp; Properties</div>
+        <ul>
+          <li>Clear, colorless liquid</li>
+          <li>Produced by <strong>choroid plexus</strong> (primarily in lateral and 4th ventricles)</li>
+          <li>Replaced ~<strong>3 times per day</strong></li>
+          <li>Brain in CSF weighs only ~25g (vs 1,400g dry weight)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Functions</div>
+        <ul>
+          <li><strong>Mechanical protection</strong> — cushions brain from violent movements</li>
+          <li>Active transport of materials</li>
+          <li>Rinses metabolic waste from CNS (glymphatic system)</li>
+          <li>Circulates from ventricles into subarachnoid space</li>
+          <li>Empties into venous system via <strong>arachnoid granulations</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Hydrocephalus — Disruption of CSF Flow</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">Communicating (Non-obstructive)</div>
+        <ul>
+          <li>Decreased CSF absorption</li>
+          <li>Overproduction of CSF</li>
+          <li>No structural blockage between ventricles</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent5)">Non-Communicating (Obstructive)</div>
+        <ul>
+          <li><strong>Most common type</strong></li>
+          <li>Flow blocked in passages <em>between</em> ventricles</li>
+          <li>Often at cerebral aqueduct level</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Signs &amp; Symptoms of Hydrocephalus</h4>
+    <ul>
+      <li>Unusually large head / rapid head circumference increase (infants)</li>
+      <li>Bulging fontanelle (infants)</li>
+      <li>Vomiting, sleepiness</li>
+      <li>"Sunset eyes" — downward deviation of eyes</li>
+      <li>Seizures, gait disturbance, cognitive deficits</li>
+    </ul>
+
+    <h4>Causes</h4>
+    <ul>
+      <li>Neural tube defects; cysts or tumors</li>
+      <li><strong>Dandy-Walker syndrome</strong> — enlargement of 4th ventricle, absence of cerebellar vermis (~1/30,000)</li>
+      <li><strong>(Arnold) Chiari malformation</strong> — downward displacement of cerebellum into foramen magnum (~1/1,000)</li>
+    </ul>
+    <p><strong>Treatment:</strong> Ventriculoperitoneal (VP) shunt or ventriculoatrial (VA) shunt</p>
+
+    <h4>Lumbar Puncture ("Spinal Tap")</h4>
+    <p>Diagnostic collection of CSF from subarachnoid space at lumbar vertebrae level. Used for: encephalitis, meningitis, multiple sclerosis, Guillain-Barré, subarachnoid hemorrhage, intracranial pressure measurement, medication administration.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 6: MENINGES
+═══════════════════════════════════════════ -->
+<div class="section s-purple" id="meninges">
+  <div class="section-header">
+    <div class="section-icon">🛡️</div>
+    <div>
+      <div class="section-title">Skull, Meninges &amp; Hematomas</div>
+      <div class="section-sub">Three Meningeal Layers · Spaces · Hematoma Types</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Three Meningeal Layers</h3>
+    <div class="mnemonic">"PAD" — Pia, Arachnoid, Dura (inside → out)</div>
+
+    <table class="tbl">
+      <tbody><tr><th>Layer</th><th>Properties</th><th>Clinical Notes</th></tr>
+      <tr>
+        <td><strong>Pia Mater</strong> (innermost)</td>
+        <td>Very thin, delicate; directly apposed to neural tissue; allows blood vessels through</td>
+        <td>Subarachnoid space is between pia and arachnoid; major arteries run here</td>
+      </tr>
+      <tr>
+        <td><strong>Arachnoid Mater</strong> (middle)</td>
+        <td>Tough but filmy, translucent; closely abuts the dura</td>
+        <td><strong>Subarachnoid space</strong>: contains CSF, arteries, veins. Arachnoid granulations drain CSF into venous sinuses</td>
+      </tr>
+      <tr>
+        <td><strong>Dura Mater</strong> (outermost)</td>
+        <td>Tough, fibrous white layer; 2 layers: periosteal (outer) + meningeal (inner)</td>
+        <td>Falx cerebri divides hemispheres; tentorium cerebelli separates cerebrum from cerebellum</td>
+      </tr>
+    </tbody></table>
+
+    <h3>Skull Landmark: Foramen Magnum</h3>
+    <p>Large opening at the base of the skull through which the spinal cord exits. Important in Chiari malformation (cerebellum herniates through it).</p>
+
+    <h3>Hematomas — Types &amp; Locations</h3>
+    <div class="callout callout-purple">
+      <strong>Key Distinction</strong>
+      <strong>Hemorrhage</strong> = active, ongoing bleeding. <strong>Hematoma</strong> = collection of blood in body's tissues. Clinical management focuses on clearing hematomas.
+    </div>
+
+    <table class="tbl">
+      <tbody><tr><th>Type</th><th>Location</th><th>Cause</th><th>Key Features</th></tr>
+      <tr>
+        <td><strong>Epidural Hematoma</strong></td>
+        <td>Between skull and dura</td>
+        <td>Rupture of middle meningeal artery (from EC, not IC); trauma/skull fracture</td>
+        <td>Often arterial; lucid interval followed by rapid deterioration; "lenticular" shape on CT</td>
+      </tr>
+      <tr>
+        <td><strong>Subdural Hematoma</strong></td>
+        <td>Between dura and arachnoid</td>
+        <td>Tears in bridging veins (venous); slower bleeding</td>
+        <td>Common in elderly (cortical atrophy stretches bridging veins); "crescent" shape on CT</td>
+      </tr>
+      <tr>
+        <td><strong>Subarachnoid Hematoma</strong></td>
+        <td>Between pia and arachnoid (actual CSF space)</td>
+        <td>Ruptured cerebral aneurysm; major brain veins/arteries</td>
+        <td>"Worst headache of life" (thunderclap); blood in CSF on LP; meningismus</td>
+      </tr>
+      <tr>
+        <td><strong>Epidural Anesthesia</strong></td>
+        <td>Epidural space of spinal cord</td>
+        <td>Intentional — analgesia</td>
+        <td>Catheter placed to deliver anesthetic; used in labor, surgery</td>
+      </tr>
+    </tbody></table>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 7: NEURONS & GLIA
+═══════════════════════════════════════════ -->
+<div class="section s-green" id="neurons">
+  <div class="section-header">
+    <div class="section-icon">⚡</div>
+    <div>
+      <div class="section-title">Neurons &amp; Glial Cells</div>
+      <div class="section-sub">Neuron Structure · Action Potentials · Neurotransmitters · Glial Types</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Neuron Structure &amp; Parts</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">Dendrites</div>
+        The part of a neuron that <strong>receives messages</strong> (chemical signals/graded potentials).
+      </div>
+      <div class="card">
+        <div class="card-title">Soma (Cell Body)</div>
+        Contains the nucleus; integrates incoming signals and generates action potentials.
+      </div>
+      <div class="card">
+        <div class="card-title">Axon</div>
+        Extension along which <strong>action potentials travel</strong>. May be myelinated for faster conduction.
+      </div>
+      <div class="card">
+        <div class="card-title">Myelin Sheath</div>
+        Insulation that speeds signal propagation: <strong>~120 m/s</strong> myelinated vs <strong>~0.5–10 m/s</strong> unmyelinated.
+      </div>
+      <div class="card">
+        <div class="card-title">Axon Terminal / Bouton</div>
+        End of axon where <strong>neurotransmitter</strong> is stored in vesicles and released into synapse.
+      </div>
+    </div>
+
+    <h3>Types of Neurons</h3>
+    <table class="tbl">
+      <tbody><tr><th>Type</th><th>Function</th><th>Notes</th></tr>
+      <tr><td><strong>Motor neurons</strong></td><td>Send signals from CNS to muscles/glands</td><td>Efferent; contract muscles, stimulate glands</td></tr>
+      <tr><td><strong>Sensory neurons</strong></td><td>Receive sensory info from outside/inside CNS</td><td>Afferent; touch, pressure, vibration, proprioception, blood O₂</td></tr>
+      <tr><td><strong>Interneurons</strong></td><td>Connect sensory and motor neurons</td><td>Located in spinal cord; responsible for reflexive actions</td></tr>
+    </tbody></table>
+
+    <h3>Signaling Mechanisms</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Electrical Signaling — Action Potentials</div>
+        <ul>
+          <li>All-or-nothing electrical impulse along axon</li>
+          <li><strong>Saltatory conduction</strong> — AP "jumps" between nodes of Ranvier (gaps in myelin) for faster conduction</li>
+          <li>~120 m/s (myelinated) vs 0.5–10 m/s (unmyelinated)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Chemical Signaling — Neurotransmitters</div>
+        <ul>
+          <li><strong>Graded potentials</strong> occur at dendrites when NT binds receptors</li>
+          <li>NT released from vesicles in terminal boutons into the synapse</li>
+          <li>Taken up by dendrites, muscles, glands, or recycled by glia</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Neurotransmitter Actions</h3>
+    <table class="tbl">
+      <tbody><tr><th>Term</th><th>Definition</th><th>Effect</th></tr>
+      <tr><td><strong>Agonist</strong></td><td>NT that binds and activates a receptor</td><td>Opens ion channel</td></tr>
+      <tr><td><strong>Excitatory (EPSP)</strong></td><td>Agonist that depolarizes the membrane</td><td>Makes neuron MORE likely to fire; stimulates muscle/gland</td></tr>
+      <tr><td><strong>Inhibitory (IPSP)</strong></td><td>Agonist that hyperpolarizes the membrane</td><td>Makes neuron LESS likely to fire; inhibits muscle/gland</td></tr>
+      <tr><td><strong>Antagonist</strong></td><td>Blocks receptor without activating it</td><td>Prevents agonist action (e.g., Naloxone blocks opioid receptors; beta blockers block adrenergic receptors)</td></tr>
+    </tbody></table>
+
+    <h3>Glial Cells</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Oligodendrocytes (CNS)</div>
+        Form <strong>myelin sheaths</strong> around axons in CNS. One oligodendrocyte can myelinate <strong>multiple</strong> axons.
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Schwann Cells (PNS)</div>
+        Form myelin sheaths in PNS. One Schwann cell per <strong>one</strong> axon. Enable PNS regeneration.
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Astrocytes (CNS)</div>
+        Star-shaped. Protect (BBB formation), recycle neurotransmitters, regulate blood flow, provide nutrients, form scars around dead tissue.
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Microglia (CNS)</div>
+        "Brain bodyguards" — immune system of CNS. Search and destroy debris, damaged neurons, infectious agents. Support neuroplasticity (secrete growth factors).
+      </div>
+    </div>
+
+    <div class="callout callout-red">
+      <strong>⭐ Multiple Sclerosis (MS) — High Yield</strong>
+      Autoimmune disease where the immune system attacks and damages the <strong>myelin sheath</strong> (oligodendrocytes). Damaged myelin slows/blocks conduction → diverse, widespread neurological symptoms (motor, sensory, visual, cognitive). Symptoms vary based on which white matter tracts are affected.
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 8: VASCULAR SUPPLY
+═══════════════════════════════════════════ -->
+<div class="section s-red" id="vascular">
+  <div class="section-header">
+    <div class="section-icon">🫀</div>
+    <div>
+      <div class="section-title">Brain Blood Supply &amp; Vascular Pathology</div>
+      <div class="section-sub">Arteries · Circle of Willis · Stroke Types · Aphasia Correlates</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Arteries vs. Veins — Quick Reference</h3>
+    <table class="tbl">
+      <tbody><tr><th>Feature</th><th>Arteries</th><th>Veins</th></tr>
+      <tr><td>Blood flow direction</td><td>Away from heart</td><td>Toward heart</td></tr>
+      <tr><td>Oxygen content</td><td>Oxygen-rich*</td><td>Oxygen-poor*</td></tr>
+      <tr><td>Wall</td><td>Thick, muscular</td><td>Thin</td></tr>
+      <tr><td>Pressure</td><td>High; has pulse</td><td>Low; no pulse</td></tr>
+      <tr><td>Valves</td><td>No</td><td>Yes (limbs; not face/head)</td></tr>
+      <tr><td>Hemorrhage risk</td><td>Higher (arterial)</td><td>Lower</td></tr>
+    </tbody></table>
+
+    <h3>Anterior &amp; Posterior Blood Supply</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Anterior Circulation</div>
+        <ul>
+          <li><strong>Internal Carotid Arteries (ICA)</strong> — supplies anterior brain</li>
+          <li>Divides into → Anterior Cerebral Artery (ACA) + Middle Cerebral Artery (MCA)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Posterior Circulation</div>
+        <ul>
+          <li><strong>Vertebral Arteries</strong> — posterior; join at brainstem midline</li>
+          <li>Form <strong>Basilar Artery</strong></li>
+          <li>Basilar → Posterior Cerebral Arteries (PCA)</li>
+          <li>Supplies brainstem, cerebellum, occipital/temporal lobes</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Circle of Willis</h3>
+    <p>Anterior and posterior circulations join via <strong>posterior communicating arteries</strong>; right and left join in a ring = <strong>Circle of Willis</strong>. Provides collateral flow if one artery is blocked. Note: only ~25% of people have a "textbook" Circle of Willis.</p>
+
+    <h3>Three Main Cerebral Arteries &amp; Their Territories</h3>
+    <table class="tbl">
+      <tbody><tr><th>Artery</th><th>Territory</th><th>Key Functions Supplied</th><th>Stroke Presentation</th></tr>
+      <tr>
+        <td><strong>ACA</strong><br>(Anterior Cerebral)</td>
+        <td>Medial frontal &amp; parietal lobes; anterior corpus callosum</td>
+        <td>Leg/foot motor &amp; sensory; supplementary motor area; executive function</td>
+        <td>Contralateral LEG weakness/sensory loss; abulia; "alien hand"</td>
+      </tr>
+      <tr>
+        <td><strong>MCA</strong><br>(Middle Cerebral)</td>
+        <td>Lateral frontal, parietal, temporal lobes; deep subcortical structures</td>
+        <td>Face/arm/hand motor &amp; sensory; Broca's area; Wernicke's area; primary auditory</td>
+        <td>Contralateral face + arm &gt; leg weakness; aphasia (LH); neglect (RH)</td>
+      </tr>
+      <tr>
+        <td><strong>PCA</strong><br>(Posterior Cerebral)</td>
+        <td>Occipital lobe, inferior/medial temporal, thalamus</td>
+        <td>Primary visual cortex; visual processing; thalamic relay; memory</td>
+        <td>Contralateral visual field cut (hemianopia); alexia without agraphia; memory deficit</td>
+      </tr>
+    </tbody></table>
+
+    <div class="callout callout-red">
+      <strong>🎯 Watershed Infarcts</strong>
+      Occur in border zones between ACA-MCA or MCA-PCA territories when blood pressure drops severely. The border zones receive blood from both systems — both are insufficient during severe hypotension. <strong>Watershed infarcts are associated with transcortical aphasia syndromes</strong> (spared repetition because the perisylvian cortex is preserved).
+    </div>
+
+    <h3>Vascular Pathologies — Stroke (CVA)</h3>
+    <div class="callout callout-red">
+      <strong>Stats to Know:</strong> Stroke is #3 killer in US; #1 cause of neurological deficits. ~795,000 strokes/year (140,000 deaths). 87% ischemic; 13% hemorrhagic.
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent5)">Ischemic Stroke (87%)</div>
+        <p><strong>Blocked blood flow</strong> to brain tissue</p>
+        <ul>
+          <li><strong>Thrombosis</strong> — clot forms at site of stenosis; atherosclerotic plaque (atheroma)</li>
+          <li><strong>Embolism</strong> — clot travels from elsewhere: cardioembolism (faulty valves), artery-to-artery, fat/cholesterol emboli</li>
+          <li><strong>Arteriosclerosis</strong> — hardening of arteries; lipid deposits in intima</li>
+          <li>Treatment: tPA within time window; mechanical thrombectomy</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent5)">Hemorrhagic Stroke (13%)</div>
+        <p><strong>Bleeding from ruptured vessel</strong></p>
+        <ul>
+          <li><strong>Intracerebral hemorrhage</strong> — rupture of intracranial arteries (hypertension)</li>
+          <li><strong>Subarachnoid hemorrhage</strong> — ruptured aneurysm; "worst headache of life"</li>
+          <li><strong>Aneurysm</strong> — ballooning of weakened/deformed artery; ~2% of population has small aneurysms</li>
+          <li>Dissection — clot at torn arterial wall</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Brainstem Blood Supply</h3>
+    <p>Supplied by <strong>posterior circulation</strong> (vertebral → basilar → PCA). Circumferential arteries supply pons and medulla. Internal auditory artery → bony labyrinth. Brainstem strokes commonly present with crossed findings (ipsilateral CN deficit + contralateral body motor/sensory deficit) due to the level of decussation.</p>
+
+    <h3>Blood-Brain Barrier (BBB)</h3>
+    <p>Tight junctions between endothelial cells in CNS blood vessels create a selective barrier. Astrocytes support the BBB. <strong>Pros:</strong> protects CNS from toxins, pathogens. <strong>Cons:</strong> limits drug delivery to CNS. Weakened by inflammation, MS, some strokes.</p>
+
+    <h3>Venous Return</h3>
+    <p>Deoxygenated blood collects in venous sinus system → converges near cerebellum → flows forward → exits as internal jugular veins through Jugular Foramen → back to heart and lungs. Venous system is low pressure; less prone to hemorrhage than arterial.</p>
+
+    <div class="quiz-box">
+      <h4>🎯 Stroke–Aphasia Correlates</h4>
+      <div class="quiz-q">
+        <span class="q-label">Q.</span> A patient has left MCA stroke affecting the inferior frontal gyrus. What aphasia type is expected?
+        <details><summary>Show answer</summary><p>Broca's aphasia — non-fluent, effortful speech, relatively preserved comprehension</p></details>
+      </div>
+      <div class="quiz-q">
+        <span class="q-label">Q.</span> Right MCA stroke commonly causes what communication deficit?
+        <details><summary>Show answer</summary><p>Left hemispatial neglect; prosodic deficits; difficulty with discourse coherence, pragmatics, and non-literal language</p></details>
+      </div>
+      <div class="quiz-q">
+        <span class="q-label">Q.</span> Which aphasia preserves repetition and why?
+        <details><summary>Show answer</summary><p>Transcortical aphasias (motor, sensory, mixed) — damage is outside the perisylvian language zone, sparing the arcuate fasciculus and repetition pathway</p></details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 9: MOTOR & SENSORY PATHWAYS
+═══════════════════════════════════════════ -->
+<div class="section s-blue" id="motor-sensory">
+  <div class="section-header">
+    <div class="section-icon">🦾</div>
+    <div>
+      <div class="section-title">Motor &amp; Somatosensory Pathways</div>
+      <div class="section-sub">Corticospinal Tract · UMN vs LMN · Sensory Pathways · Spinal Cord</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Corticospinal (Pyramidal) Tract</h3>
+    <p>Primary voluntary motor pathway. Originates in primary motor cortex (precentral gyrus) → descends through internal capsule → cerebral peduncles (midbrain) → pons → medullary pyramids → <strong>decussates (crosses)</strong> at the medullary-spinal junction → descends as <strong>lateral corticospinal tract</strong> → synapses on lower motor neurons (LMNs) in anterior horn of spinal cord → efferent to muscles.</p>
+
+    <h3>UMN vs. LMN Lesions</h3>
+    <table class="tbl">
+      <tbody><tr><th>Feature</th><th>Upper Motor Neuron (UMN) Lesion</th><th>Lower Motor Neuron (LMN) Lesion</th></tr>
+      <tr><td>Location</td><td>Cortex to anterior horn (above LMN)</td><td>Anterior horn cell or PNS nerve</td></tr>
+      <tr><td>Tone</td><td><strong>Increased (spasticity)</strong></td><td><strong>Decreased (flaccidity)</strong></td></tr>
+      <tr><td>Reflexes</td><td>Hyperreflexia; Babinski sign (+)</td><td>Hyporeflexia / areflexia</td></tr>
+      <tr><td>Atrophy</td><td>Mild, disuse</td><td>Severe, early</td></tr>
+      <tr><td>Fasciculations</td><td>Absent</td><td>Present</td></tr>
+      <tr><td>Weakness pattern</td><td>Contralateral; affects groups of muscles</td><td>Ipsilateral; affects individual muscles</td></tr>
+      <tr><td>Example</td><td>Stroke, cerebral palsy (spastic)</td><td>Polio, ALS LMN component, Bell's palsy</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-blue">
+      <strong>📌 SLP Relevance — Spastic vs. Flaccid Dysarthria</strong>
+      UMN lesions → <strong>spastic dysarthria</strong>: strained-strangled voice, hypernasality, slow rate, imprecise consonants. LMN lesions → <strong>flaccid dysarthria</strong>: breathy voice, hypernasality, weakness-based imprecision. Bilateral UMN lesions → <strong>pseudobulbar palsy</strong> (include emotional lability).
+    </div>
+
+    <h3>Three Major Long Tracts</h3>
+    <table class="tbl">
+      <tbody><tr><th>Tract</th><th>Function</th><th>Decussation</th><th>Key Lesion Finding</th></tr>
+      <tr><td><strong>Lateral Corticospinal</strong></td><td>Voluntary movement</td><td>Medullary pyramids (below brainstem)</td><td>Contralateral weakness; Babinski (+)</td></tr>
+      <tr><td><strong>Posterior Column–Medial Lemniscal</strong></td><td>Vibration, proprioception, fine touch (discriminative)</td><td>Medulla (nucleus gracilis/cuneatus)</td><td>Ipsilateral loss below lesion; + Romberg</td></tr>
+      <tr><td><strong>Spinothalamic (Anterolateral)</strong></td><td>Pain, temperature, crude touch</td><td>Spinal cord (within 1–2 levels of entry)</td><td>Contralateral loss 1–2 levels below lesion</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-blue">
+      <strong>⭐ Brown-Séquard Syndrome (Hemi-cord Lesion)</strong>
+      Ipsilateral: UMN weakness below lesion + loss of proprioception/vibration.<br>
+      Contralateral: Loss of pain and temperature (crossed spinothalamic tract).
+    </div>
+
+    <h3>Motor Neuron Disease</h3>
+    <p><strong>ALS (Amyotrophic Lateral Sclerosis)</strong> — affects both UMN and LMN → mixed spastic-flaccid features. Progressive weakness, atrophy, fasciculations with spasticity. Communication (AAC) and swallowing management is a core SLP role.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 10: HIGHER CORTICAL FUNCTIONS
+═══════════════════════════════════════════ -->
+<div class="section s-gold" id="higher">
+  <div class="section-header">
+    <div class="section-icon">💬</div>
+    <div>
+      <div class="section-title">Higher Cortical Function</div>
+      <div class="section-sub">Aphasia · RHD · Neglect · Frontal Lobe · Visual Processing</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Aphasia Classification</h3>
+    <table class="tbl">
+      <tbody><tr><th>Type</th><th>Fluency</th><th>Comprehension</th><th>Repetition</th><th>Lesion Site</th></tr>
+      <tr><td><strong>Broca's</strong></td><td>Non-fluent</td><td>Relatively intact</td><td>Impaired</td><td>LH inferior frontal gyrus (BA 44/45)</td></tr>
+      <tr><td><strong>Wernicke's</strong></td><td>Fluent (paraphasic)</td><td>Impaired</td><td>Impaired</td><td>LH posterior superior temporal gyrus</td></tr>
+      <tr><td><strong>Conduction</strong></td><td>Fluent</td><td>Relatively intact</td><td><strong>Severely impaired</strong></td><td>Arcuate fasciculus / supramarginal gyrus</td></tr>
+      <tr><td><strong>Global</strong></td><td>Non-fluent</td><td>Impaired</td><td>Impaired</td><td>Large LH perisylvian lesion (MCA)</td></tr>
+      <tr><td><strong>Transcortical Motor</strong></td><td>Non-fluent</td><td>Intact</td><td><strong>Intact</strong></td><td>Anterior to Broca's (ACA or watershed)</td></tr>
+      <tr><td><strong>Transcortical Sensory</strong></td><td>Fluent</td><td>Impaired</td><td><strong>Intact</strong></td><td>Posterior to Wernicke's (PCA or watershed)</td></tr>
+      <tr><td><strong>Anomic</strong></td><td>Fluent</td><td>Intact</td><td>Intact</td><td>Variable (angular gyrus common)</td></tr>
+    </tbody></table>
+    <div class="mnemonic">"Fluency–Comprehension–Repetition" = the 3 keys to aphasia classification</div>
+
+    <h3>Right Hemisphere Damage (RHD)</h3>
+    <div class="callout callout-gold">
+      <strong>Note:</strong> RHD individuals may have superficially normal conversation — deficits emerge in broader communicative contexts. Often have <strong>anosognosia</strong> (lack of awareness of deficits) which complicates treatment.
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Prosodic Deficits</div>
+        <ul>
+          <li>Flat, monotonous speech (expressive aprosodia)</li>
+          <li>Difficulty using prosody to decode others' messages</li>
+          <li>Trouble distinguishing questions from statements</li>
+          <li>Difficulty interpreting facial expressions and emotional content</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Linguistic &amp; Discourse Deficits</div>
+        <ul>
+          <li>Reduced ability to access non-dominant semantic concepts</li>
+          <li>Difficulty resolving lexical ambiguity, understanding puns/jokes</li>
+          <li>Misses the main point of communication</li>
+          <li>Trouble organizing discourse / staying on topic</li>
+          <li>Difficulty with inference and indirect language</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Hemispatial Neglect</h3>
+    <p><strong>Neglect</strong> — disordered attention causing failure to attend to one side of space. Most commonly: RH lesion → <strong>left hemispatial neglect</strong>.</p>
+    <p>Thought to arise from the left hemisphere failing to direct attention to the left world (the right hemisphere normally provides bilateral attentional coverage).</p>
+    <p><strong>Assessment:</strong> Line bisection, cancellation tasks, text reading, drawing (bisect lines toward right, cancel only right items, omit left side of drawings).</p>
+    <p>Important: information may be perceived on an unconscious level despite apparent neglect.</p>
+
+    <h3>Frontal Lobe Disorders</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">Prefrontal Cortex (Executive)</div>
+        <ul>
+          <li>Abulia — lack of motivation/initiation</li>
+          <li>Perseveration — inability to shift mental sets</li>
+          <li>Poor planning, sequencing, problem-solving</li>
+          <li>Disinhibition (orbitofrontal damage)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Motor Frontal (Pre-motor)</div>
+        <ul>
+          <li>Apraxia — impaired sequencing of volitional movements despite intact strength and sensation</li>
+          <li>Limb-kinetic apraxia vs. ideomotor apraxia</li>
+          <li>Verbal/oral apraxia = apraxia of speech (AOS)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Visual Association Cortex &amp; Higher Visual Processing</h3>
+    <table class="tbl">
+      <tbody><tr><th>Disorder</th><th>Definition</th><th>Lesion</th></tr>
+      <tr><td>Prosopagnosia</td><td>Inability to recognize familiar faces</td><td>Bilateral fusiform gyrus (inferior temporal)</td></tr>
+      <tr><td>Alexia without Agraphia</td><td>Cannot read; can write</td><td>Left occipital + posterior corpus callosum (disconnects right visual from left language areas)</td></tr>
+      <tr><td>Cortical Blindness</td><td>Blind but denies it (Anton's syndrome)</td><td>Bilateral occipital lobes</td></tr>
+    </tbody></table>
+
+    <h3>Attention &amp; Consciousness</h3>
+    <p><strong>Delirium</strong> — acute fluctuating mental status change; impaired attention; medical cause. Common in hospital settings; impairs communication. <strong>Dementia</strong> — chronic, progressive cognitive decline. Both are high-priority SLP diagnoses for assessment and management.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 11: NERVOUS SYSTEM DEVELOPMENT
+═══════════════════════════════════════════ -->
+<div class="section s-purple" id="development">
+  <div class="section-header">
+    <div class="section-icon">🧬</div>
+    <div>
+      <div class="section-title">NS Development &amp; CNS vs PNS Differences</div>
+      <div class="section-sub">Neural Tube · Neural Crest · Development Disorders · Regeneration</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Embryological Development</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Neural Tube → CNS</div>
+        <ul>
+          <li>Ectoderm folds to form the <strong>neural tube</strong></li>
+          <li>Tube fuses in the center first, then toward cranial and caudal ends</li>
+          <li>Cavity becomes the <strong>ventricular system</strong></li>
+          <li>Swellings develop into brain; tube becomes spinal cord</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Neural Crest → PNS</div>
+        <ul>
+          <li>As neural tube fuses, cells from crest <strong>break away</strong></li>
+          <li>These <strong>neural crest cells</strong> develop into PNS</li>
+          <li>Form dorsal root ganglia, cranial nerve ganglia, autonomic ganglia</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Neural Tube Defects</h3>
+    <table class="tbl">
+      <tbody><tr><th>Condition</th><th>Defect</th><th>Features</th></tr>
+      <tr><td><strong>Anencephaly</strong></td><td>Failure of rostral neural tube to close</td><td>Absence of major portions of brain/skull; not compatible with prolonged life</td></tr>
+      <tr><td><strong>Spina Bifida Occulta</strong></td><td>Vertebra malformed only; no opening</td><td>Hidden; dimple, hair, or birthmark over site; no nerve damage</td></tr>
+      <tr><td><strong>Meningocele</strong></td><td>Sac of CSF protrudes through vertebral opening</td><td>Usually no nerve damage</td></tr>
+      <tr><td><strong>Myelomeningocele</strong></td><td>Most severe; spinal cord + nerves protrude</td><td>Nerve damage, disabilities; hydrocephalus may occur</td></tr>
+    </tbody></table>
+
+    <h3>CNS vs. PNS Differences</h3>
+    <table class="tbl">
+      <tbody><tr><th>Feature</th><th>CNS</th><th>PNS</th></tr>
+      <tr><td>Blood supply barrier</td><td><strong>Blood-Brain Barrier</strong> — tight junctions; selective permeability</td><td>Leakier vessels; no BBB</td></tr>
+      <tr><td>Regeneration</td><td><strong>Cannot regenerate</strong> neurons (but cortical remapping possible)</td><td><strong>Can regenerate</strong> (Schwann cells support axon regrowth)</td></tr>
+      <tr><td>Myelin forming cell</td><td>Oligodendrocytes</td><td>Schwann cells</td></tr>
+      <tr><td>Development</td><td>Neural tube</td><td>Neural crest</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-purple">
+      <strong>🔬 Neuroplasticity &amp; Rehab Relevance</strong>
+      Although CNS neurons cannot regenerate, <strong>cortical remapping</strong> is possible — this is the neurological basis for rehabilitation (speech therapy, motor rehabilitation). Growth signaling pathways are suppressed in adult CNS to maintain stability; researchers are working to release this suppression for clinical regeneration purposes.
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     QUICK REFERENCE: BRAIN LOBES HAT
+═══════════════════════════════════════════ -->
+<div class="section s-gold">
+  <div class="section-header">
+    <div class="section-icon">⭐</div>
+    <div>
+      <div class="section-title">High-Yield Quick Reference</div>
+      <div class="section-sub">Mnemonics · Key Numbers · Exam Tips</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Key Numbers to Memorize</h3>
+    <div class="cards">
+      <div class="card"><div class="card-title">20%</div>Brain uses 20% of body's O₂ and glucose despite being 2% of body mass</div>
+      <div class="card"><div class="card-title">12</div>Pairs of cranial nerves (from skull foramina; sensory, motor, or mixed)</div>
+      <div class="card"><div class="card-title">31</div>Pairs of spinal nerves (all mixed; ventral = motor, dorsal = sensory)</div>
+      <div class="card"><div class="card-title">87% / 13%</div>Ischemic vs. hemorrhagic strokes; ~795,000 strokes/year in US</div>
+      <div class="card"><div class="card-title">3×/day</div>CSF is replaced approximately 3 times per 24 hours</div>
+      <div class="card"><div class="card-title">25g vs 1,400g</div>Brain weight in CSF vs. dry weight (CSF provides buoyancy/protection)</div>
+    </div>
+
+    <h3>Essential Mnemonics</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">SAME</div>
+        <strong>S</strong>ensory = <strong>A</strong>fferent; <strong>M</strong>otor = <strong>E</strong>fferent
+      </div>
+      <div class="card">
+        <div class="card-title">PAD (meninges out→in)</div>
+        <strong>P</strong>ia (innermost) → <strong>A</strong>rachnoid → <strong>D</strong>ura (outermost)
+      </div>
+      <div class="card">
+        <div class="card-title">3 keys to aphasia</div>
+        Fluency → Comprehension → Repetition
+      </div>
+      <div class="card">
+        <div class="card-title">On Old Olympus Towering Tops…</div>
+        Cranial nerves I–XII: Olfactory, Optic, Oculomotor, Trochlear, Trigeminal, Abducens, Facial, Vestibulocochlear, Glossopharyngeal, Vagus, Accessory, Hypoglossal
+      </div>
+    </div>
+
+    <h3>Stroke → Aphasia Cheat Sheet</h3>
+    <table class="tbl">
+      <tbody><tr><th>Artery</th><th>Area Affected</th><th>Aphasia / Deficit</th></tr>
+      <tr><td>LH MCA (superior division)</td><td>Broca's area</td><td>Broca's aphasia + right face/arm weakness</td></tr>
+      <tr><td>LH MCA (inferior division)</td><td>Wernicke's area</td><td>Wernicke's aphasia (no motor deficits)</td></tr>
+      <tr><td>LH MCA (complete)</td><td>Entire perisylvian zone</td><td>Global aphasia + right hemiplegia</td></tr>
+      <tr><td>LH ACA or watershed</td><td>Anterior to Broca's</td><td>Transcortical motor aphasia (good repetition)</td></tr>
+      <tr><td>LH PCA or watershed</td><td>Posterior to Wernicke's</td><td>Transcortical sensory aphasia (good repetition)</td></tr>
+      <tr><td>LH MCA deep (arcuate fasc.)</td><td>Broca's–Wernicke's connection</td><td>Conduction aphasia (severely impaired repetition)</td></tr>
+      <tr><td>RH MCA</td><td>Right hemisphere</td><td>Left neglect + prosodic/pragmatic deficits</td></tr>
+    </tbody></table>
+
+    <h3>SLP-Relevant Cranial Nerves</h3>
+    <table class="tbl">
+      <tbody><tr><th>CN</th><th>Name</th><th>SLP Function</th></tr>
+      <tr><td>V</td><td>Trigeminal</td><td>Jaw movement (V3 motor), facial sensation, bite force</td></tr>
+      <tr><td>VII</td><td>Facial</td><td>Facial expression, eye closure, taste anterior 2/3 tongue</td></tr>
+      <tr><td>VIII</td><td>Vestibulocochlear</td><td>Hearing (cochlear branch), balance (vestibular branch)</td></tr>
+      <tr><td>IX</td><td>Glossopharyngeal</td><td>Taste posterior 1/3, gag reflex, pharyngeal sensation</td></tr>
+      <tr><td>X</td><td>Vagus</td><td>Phonation (recurrent laryngeal), velopharyngeal, swallowing</td></tr>
+      <tr><td>XI</td><td>Accessory (Spinal)</td><td>Head turn (SCM), shoulder elevation (trapezius)</td></tr>
+      <tr><td>XII</td><td>Hypoglossal</td><td>Tongue movement (all intrinsic + most extrinsic)</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-gold">
+      <strong>🎓 Final Exam Strategy (From Your Study Guide)</strong>
+      <ol style="padding-left:20px; margin-top:8px;">
+        <li>Active recall + spaced repetition — don't just re-read</li>
+        <li>Do practice questions regularly — identify weak areas</li>
+        <li>Teach concepts out loud (the "Feynman technique")</li>
+        <li>Focus on high-yield topics first (Neurology is ~16–18% of Praxis)</li>
+        <li>Final week: review notes → full-length practice tests → weak areas → rest &amp; confidence</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     SECTION 12: CRANIAL NERVES (V, VII, IX, X, XII)
+═══════════════════════════════════════════ -->
+<div class="section s-red" id="cranial-nerves">
+  <div class="section-header">
+    <div class="section-icon">🦷</div>
+    <div>
+      <div class="section-title">Cranial Nerves: SLP Focus (V, VII, IX, X, XII)</div>
+      <div class="section-sub">Unit 2, Lecture 1 · Anatomy, Function &amp; Clinical Testing</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>The 12 Cranial Nerves — Overview</h3>
+    <div class="mnemonic">"On Old Olympus' Towering Tops A Fin And German Viewed Some Hops" — CN I–XII</div>
+    <div class="mnemonic">"Some Say Marry Money But My Brother Says Big Brains Mean More" — Sensory/Motor/Both for each CN</div>
+
+    <p>Fiber type codes: <strong>SS</strong> = Special Sensory · <strong>GS</strong> = General Sensory · <strong>VS</strong> = Visceral Sensory · <strong>BM</strong> = Branchial Motor · <strong>SM</strong> = Somatic Motor · <strong>VM</strong> = Visceral Motor</p>
+
+    <h3>All 12 Cranial Nerves — Quick Reference</h3>
+    <table class="tbl">
+      <tbody><tr><th>CN</th><th>Name</th><th>Type</th><th>Key Functions</th></tr>
+      <tr><td>I</td><td>Olfactory</td><td>SS</td><td>Smell; bypasses thalamus, projects directly to telencephalon</td></tr>
+      <tr><td>II</td><td>Optic</td><td>SS</td><td>Vision; projects to LGN of thalamus and midbrain superior colliculus</td></tr>
+      <tr><td>III</td><td>Oculomotor</td><td>SM+VM</td><td>4 of 6 extrinsic eye muscles + levator palpebrae; pupil constriction, lens accommodation</td></tr>
+      <tr><td>IV</td><td>Trochlear</td><td>SM</td><td>Superior oblique muscle; eye intorsion</td></tr>
+      <tr><td><strong>V</strong></td><td><strong>Trigeminal</strong></td><td>GS+BM</td><td>Face/head sensation; jaw muscles (mastication); tensor tympani; tensor veli palatini</td></tr>
+      <tr><td>VI</td><td>Abducens</td><td>SM</td><td>Lateral rectus; eye abduction</td></tr>
+      <tr><td><strong>VII</strong></td><td><strong>Facial</strong></td><td>GS+SS+VM+BM</td><td>Facial expression; taste anterior 2/3 tongue; salivary glands (not parotid); stapedius</td></tr>
+      <tr><td>VIII</td><td>Vestibulocochlear</td><td>SS</td><td>Hearing (cochlear nuclei); balance (vestibular nuclei)</td></tr>
+      <tr><td><strong>IX</strong></td><td><strong>Glossopharyngeal</strong></td><td>GS+SS+VS+VM+BM</td><td>Taste post 1/3 tongue; pharyngeal sensation; gag (afferent); parotid gland; stylopharyngeus</td></tr>
+      <tr><td><strong>X</strong></td><td><strong>Vagus</strong></td><td>GS+SS+VS+VM+BM</td><td>Laryngeal/pharyngeal/palatal muscles; viscera; voice; swallowing; gag (efferent)</td></tr>
+      <tr><td>XI</td><td>Spinal Accessory</td><td>BM</td><td>Sternocleidomastoid (head turn); trapezius (shoulder elevation)</td></tr>
+      <tr><td><strong>XII</strong></td><td><strong>Hypoglossal</strong></td><td>SM</td><td>All intrinsic + most extrinsic tongue muscles</td></tr>
+    </tbody></table>
+
+    <h3>CN V — Trigeminal Nerve</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Anatomy &amp; Function</div>
+        <ul>
+          <li><strong>GS:</strong> Sensation from face, scalp, oral/nasal cavities, meninges, cornea → chief + descending nuclei of V</li>
+          <li>Three branches: <strong>Ophthalmic (V1), Maxillary (V2), Mandibular (V3)</strong></li>
+          <li><strong>BM:</strong> Muscles of mastication (masseter, pterygoids, temporalis); tensor tympani; tensor veli palatini — via V3 (mandibular branch)</li>
+          <li>Mesencephalic nucleus of V = proprioceptive neurons for jaw position</li>
+          <li><strong>UMN input is bilateral</strong> onto trigeminal LMNs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Clinical Testing</div>
+        <ul>
+          <li><strong>Sensory:</strong> Sharp vs. blunt to V1, V2, V3 regions with eyes closed; avoid mandible angle (cervical nerve territory)</li>
+          <li><strong>Corneal reflex:</strong> CN V afferent (ophthalmic) → CN VII efferent (blink) — both eyes blink bilaterally</li>
+          <li><strong>Motor:</strong> Palpate masseters while patient clenches; jaw protrudes straight ahead with intact bilateral pterygoids</li>
+          <li><strong>Jaw jerk reflex:</strong> Present jaw jerk = <em>abnormal</em> → suggests UMN lesion above the pons</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>CN VII — Facial Nerve</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Anatomy &amp; Function</div>
+        <ul>
+          <li><strong>GS:</strong> Somesthesia from external ear → descending nucleus of V</li>
+          <li><strong>SS:</strong> Taste anterior 2/3 tongue → nucleus solitarius</li>
+          <li><strong>VM:</strong> Salivary glands (all except parotid) via superior salivatory nucleus</li>
+          <li><strong>BM:</strong> Muscles of facial expression + stapedius muscle</li>
+          <li>UMN input: <strong>bilateral</strong> to forehead (frontalis) but <strong>contralateral</strong> to lower face</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">UMN vs LMN Facial Palsy</div>
+        <ul>
+          <li><strong>UMN lesion (central)</strong> — forehead SPARED (bilateral cortical input), lower face affected contralaterally</li>
+          <li><strong>LMN lesion (Bell's Palsy)</strong> — entire ipsilateral face affected, including forehead</li>
+          <li>Bell's Palsy: idiopathic; 85% recover fully; ~15% permanent deficit; travels through temporal bone</li>
+          <li><strong>Duchenne smile</strong> (spontaneous emotional) ≠ volitional — different neural pathways</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout callout-red">
+      <strong>🎯 High-Yield: Testing CN VII</strong>
+      Eye closure (bilaterally?), forehead wrinkling, whistling/cheek inflation, smile (show teeth). Also: nasal mirror for nasal escape; taste anterior 2/3 tongue (ageusia = taste loss); hyperacusis (stapedius paralysis); eye dryness.
+    </div>
+
+    <h3>CN IX — Glossopharyngeal Nerve</h3>
+    <div class="card">
+      <div class="card-title">Anatomy, Function &amp; Testing</div>
+      <ul>
+        <li><strong>GS:</strong> Posterior 1/3 tongue + faucial pillars → descending nucleus of V</li>
+        <li><strong>SS:</strong> Taste posterior 1/3 tongue → nucleus solitarius</li>
+        <li><strong>VS:</strong> Carotid body baroreceptors (blood pressure feedback) → nucleus solitarius</li>
+        <li><strong>VM:</strong> Parotid gland (via inferior salivatory nucleus)</li>
+        <li><strong>BM:</strong> Stylopharyngeus muscle (via nucleus ambiguus)</li>
+        <li>UMN input is <strong>bilateral</strong> onto palate/larynx/pharynx LMNs</li>
+        <li><strong>Testing:</strong> Afferent arm of gag reflex (touching pharyngeal mucosa); reports of numbness in throat; swallow triggering</li>
+        <li>Bilateral loss only raises blood pressure (carotid body feedback lost)</li>
+      </ul>
+    </div>
+
+    <h3>CN X — Vagus Nerve</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Anatomy &amp; Function</div>
+        <ul>
+          <li><strong>GS:</strong> External ear, larynx, pharynx, trachea → descending nucleus of V</li>
+          <li><strong>SS:</strong> Taste from epiglottal area → nucleus solitarius</li>
+          <li><strong>VS:</strong> Visceral sensory from pharynx, larynx, viscera</li>
+          <li><strong>VM:</strong> Viscera (gut) via dorsal motor nucleus of X</li>
+          <li><strong>BM:</strong> Laryngeal, pharyngeal, and palatal muscles via <strong>nucleus ambiguus</strong></li>
+          <li>Recurrent laryngeal nerve (RLN): loops under aortic arch (left) or subclavian (right) — vulnerable to mediastinal pathology</li>
+          <li>Vagus Nerve Stimulation (VNS): FDA-approved for epilepsy (1997) and depression (2005)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Clinical Testing</div>
+        <ul>
+          <li>Soft palate elevation symmetrically during "Aah" — uvula deviates AWAY from side of lesion</li>
+          <li>Gag reflex: motor arm (efferent) is CN X via nucleus ambiguus</li>
+          <li>Nasal mirror under nostrils for nasal escape during "pa, pa, pa"</li>
+          <li>Voice quality: hoarseness/dysphonia (unilateral VF paralysis); inspiratory stridor (bilateral)</li>
+          <li>Dysphagia assessment: water swallow trial</li>
+          <li>Strong cough with good glottic closure</li>
+          <li><strong>UMN input is bilateral</strong> — bilateral cortical control of palate/larynx/pharynx</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>CN XII — Hypoglossal Nerve</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Anatomy &amp; Function</div>
+        <ul>
+          <li><strong>SM:</strong> All intrinsic tongue muscles + most extrinsic (genioglossus = protrusion)</li>
+          <li>From hypoglossal motor nucleus in medulla</li>
+          <li><strong>UMN input is contralateral</strong> (unlike most cranial nerve LMNs)</li>
+          <li>Lesion: tongue deviates <strong>toward</strong> the side of LMN lesion (weak side)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Clinical Testing</div>
+        <ul>
+          <li>Observe tongue at rest: atrophy? fibrillations? fasciculations?</li>
+          <li>Tongue protrusion: does it deviate? (toward weak side)</li>
+          <li>Push tongue against cheek while examiner resists</li>
+          <li>Lingual sounds: "la-la-la," "ta-ta-ta," "da-da-da" — tongue tip to alveolar ridge</li>
+          <li>Food manipulation difficulty reported?</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="quiz-box">
+      <h4>🎯 Cranial Nerve Quick Review</h4>
+      <div class="quiz-q"><span class="q-label">Q1.</span> A patient's uvula deviates to the RIGHT during phonation. Which side has the CN X lesion?
+        <details><summary>Show answer</summary><p>LEFT side — the intact right vagus pulls the uvula toward it. Uvula deviates AWAY from the lesion side.</p></details>
+      </div>
+      <div class="quiz-q"><span class="q-label">Q2.</span> Bell's Palsy affects the LEFT face entirely (forehead + lower). This is a ___ (UMN/LMN) lesion.
+        <details><summary>Show answer</summary><p>LMN — forehead involvement (bilateral cortical UMN input preserves forehead in central lesions). Bell's Palsy = LMN/peripheral CN VII lesion.</p></details>
+      </div>
+      <div class="quiz-q"><span class="q-label">Q3.</span> Which cranial nerve provides the afferent vs. efferent arm of the gag reflex?
+        <details><summary>Show answer</summary><p>Afferent (sensory input) = CN IX (Glossopharyngeal). Efferent (motor output/gag) = CN X (Vagus).</p></details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 13: PATHWAYS DEEP DIVE
+═══════════════════════════════════════════ -->
+<div class="section s-blue" id="pathways-deep">
+  <div class="section-header">
+    <div class="section-icon">🛤️</div>
+    <div>
+      <div class="section-title">Neural Pathways — Complete Deep Dive</div>
+      <div class="section-sub">Meeting 7 · All Descending &amp; Ascending Tracts · Decussation Levels</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Descending (Motor) Tracts</h3>
+
+    <h4>Pyramidal System (Corticospinal + Corticobulbar)</h4>
+    <p>Named because fibers pass through the <strong>pyramids of the medulla</strong>. Originates from motor cortex (&gt;50%), pre-motor cortex, and parietal cortex.</p>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Lateral Corticospinal Tract</div>
+        <ol style="padding-left:18px; font-size:13.5px;">
+          <li>UMN in cerebral cortex (precentral gyrus)</li>
+          <li>Internal capsule (posterior limb)</li>
+          <li>Midbrain (basis pedunculi / cerebral peduncles)</li>
+          <li>Ventral pons</li>
+          <li><strong>Medullary pyramids → pyramidal decussation</strong> (85% of fibers cross here)</li>
+          <li>Lateral corticospinal tract in spinal cord</li>
+          <li>LMN in ventral horn of spinal cord</li>
+        </ol>
+        <p style="margin-top:8px"><em>Contralateral control of limbs; lateral motor system</em></p>
+      </div>
+      <div class="card">
+        <div class="card-title">Anterior Corticospinal Tract</div>
+        <ol style="padding-left:18px; font-size:13.5px;">
+          <li>UMN in cerebral cortex</li>
+          <li>Internal capsule</li>
+          <li>Midbrain (basis pedunculi)</li>
+          <li>Ventral pons</li>
+          <li>Through pyramids (medulla) — <strong>does NOT cross here</strong> (15% of fibers)</li>
+          <li>Anterior white matter tract of spinal cord</li>
+          <li>Crosses via <strong>anterior white commissure</strong> near level of innervation</li>
+          <li>LMN in ventral horn — contralateral or bilateral</li>
+        </ol>
+        <p style="margin-top:8px"><em>Bilateral control of trunk musculature; medial motor system</em></p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <div class="card-title">Corticobulbar Tract</div>
+      <p>Controls muscles of the head and face via cranial nerves. Path: Cerebral cortex (lower 1/3) → Internal capsule → Midbrain (basis pedunculi) → Synapse at brainstem cranial nerve LMN nuclei.</p>
+      <p><strong>Key UMN control pattern for cranial nerves:</strong></p>
+      <ul>
+        <li><strong>Bilateral control:</strong> most pharynx, larynx, palate muscles (CNs IX, X) — bilateral cortical input means a unilateral stroke often spares these functions</li>
+        <li><strong>Contralateral control:</strong> lower facial muscles (CN VII), tongue (CN XII) — unilateral UMN lesion causes contralateral weakness</li>
+        <li><strong>Bilateral forehead (CN VII):</strong> frontalis receives bilateral UMN input → preserved in central lesions</li>
+      </ul>
+    </div>
+
+    <h4>Extrapyramidal Tracts (Indirect Motor System)</h4>
+    <table class="tbl">
+      <tbody><tr><th>Tract</th><th>UMN Origin</th><th>Function</th><th>SLP Note</th></tr>
+      <tr><td><strong>Rubrospinal</strong></td><td>Red nucleus (midbrain)</td><td>Muscle tone for limb extension; arm swinging; infant crawling</td><td>Rudimentary in humans</td></tr>
+      <tr><td><strong>Tectospinal</strong></td><td>Superior colliculus (midbrain)</td><td>Reflexive head/eye movements to visual and auditory stimuli</td><td>Attention orientation</td></tr>
+      <tr><td><strong>Vestibulospinal</strong></td><td>Vestibular nuclei (pons + medulla)</td><td>Conveys balance/equilibrium info; reflexive postural adjustments</td><td>Balance for speech posture</td></tr>
+      <tr><td><strong>Reticulospinal</strong></td><td>Reticular formation (pons + medulla)</td><td>Integrates sensory+motor; muscle tone; pain modulation</td><td>Palatopharyngolaryngeal myoclonus</td></tr>
+      <tr><td><strong>Corticoreticular</strong></td><td>Cortex → reticular formation</td><td>Coordinates multiple craniomotor systems (e.g., talking while chewing)</td><td>Key for speech coordination</td></tr>
+    </tbody></table>
+
+    <h3>Ascending (Sensory) Tracts</h3>
+
+    <h4>General Rules of Sensory Pathways (3-neuron chain)</h4>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">1st Order Neuron</div>
+        Unipolar or bipolar. Cell body in <strong>dorsal root ganglion</strong> (or cranial nerve sensory ganglion). Central process projects to ipsilateral CNS.
+      </div>
+      <div class="card">
+        <div class="card-title">2nd Order Neuron</div>
+        Cell body in spinal cord or brainstem. <strong>Axons decussate</strong> and project to thalamus. (Timing of decussation differs by tract!)
+      </div>
+      <div class="card">
+        <div class="card-title">3rd Order Neuron</div>
+        Cell body in <strong>thalamus</strong>. Axons travel through posterior limb of internal capsule → primary sensory cortex (postcentral gyrus).
+      </div>
+    </div>
+
+    <h4>Sensory Receptors by Modality</h4>
+    <table class="tbl">
+      <tbody><tr><th>Modality</th><th>Receptor Type</th><th>Pathway</th></tr>
+      <tr><td>Crude touch, pain, temperature</td><td>Free/bare nerve endings</td><td>Spinothalamic (anterolateral)</td></tr>
+      <tr><td>Discriminative touch (pressure, vibration)</td><td>Meissner's, Pacinian, Ruffini, Merkel</td><td>Posterior column-medial lemniscal</td></tr>
+      <tr><td>Proprioception (joint position, muscle length)</td><td>Muscle spindles (Ia, II), Golgi tendon organs, joint receptors</td><td>Posterior column-medial lemniscal + spinocerebellar</td></tr>
+    </tbody></table>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Posterior Column–Medial Lemniscal (PCML)</div>
+        <p><strong>Carries:</strong> Fine discriminative touch, vibration, proprioception, kinesthesia</p>
+        <ol style="font-size:13px; padding-left:16px;">
+          <li>1st order: dorsal root ganglion → dorsal horn → ipsilateral posterior columns</li>
+          <li>Cuneatus (arm, above T6) / Gracilis (leg, below T6)</li>
+          <li>2nd order: synapse in nucleus gracilis/cuneatus in medulla → <strong>decussates in medulla</strong></li>
+          <li>Medial lemniscus → thalamus (VPL)</li>
+          <li>3rd order: thalamus → posterior limb internal capsule → somatosensory cortex</li>
+        </ol>
+        <p style="margin-top:6px; font-size:13px"><em>Ipsilateral in cord; crossed above medulla</em></p>
+      </div>
+      <div class="card">
+        <div class="card-title">Spinothalamic Tract (Anterolateral)</div>
+        <p><strong>Carries:</strong> Pain, temperature, crude touch</p>
+        <ol style="font-size:13px; padding-left:16px;">
+          <li>1st order: dorsal root ganglion → enters cord</li>
+          <li>2nd order: synapses in ipsilateral dorsal horn → <strong>decussates immediately</strong> via anterior white commissure (within 1–2 spinal levels)</li>
+          <li>Ascends in contralateral anterior/lateral cord</li>
+          <li>Thalamus (VPL)</li>
+          <li>3rd order: thalamus → somatosensory cortex</li>
+        </ol>
+        <p style="margin-top:6px; font-size:13px"><em>Crosses in spinal cord, 1–2 levels above entry</em></p>
+      </div>
+    </div>
+
+    <h3>Decussation Levels — Summary Table</h3>
+    <table class="tbl">
+      <tbody><tr><th>Pathway</th><th>Function</th><th>Name &amp; Level of Decussation</th></tr>
+      <tr><td>Lateral Corticospinal</td><td>Voluntary limb movement</td><td>Pyramidal decussation — cervico-medullary junction (medulla)</td></tr>
+      <tr><td>Posterior Column–Medial Lemniscal</td><td>Vibration, fine touch, proprioception</td><td>Medulla (nucleus gracilis/cuneatus)</td></tr>
+      <tr><td>Spinothalamic</td><td>Pain, temperature, crude touch</td><td>Anterior white commissure — spinal cord, 1–2 levels above entry</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-blue">
+      <strong>⭐ Brown-Séquard Syndrome — Applying Pathway Knowledge</strong>
+      Hemisection of spinal cord produces: IPSILATERAL loss of proprioception/vibration (PCML crosses in medulla, above lesion) + ipsilateral UMN weakness. CONTRALATERAL loss of pain/temperature (spinothalamic crosses immediately in cord, below lesion level). Classic board question!
+    </div>
+
+    <h3>Additional Ascending Tracts</h3>
+    <ul>
+      <li><strong>Trigeminal tract</strong> — carries sensory info from face via CN V; 3rd order neurons from VPM of thalamus</li>
+      <li><strong>Spinocerebellar tract</strong> — carries proprioception from muscles/joints to cerebellum for error correction during ongoing movement; provides moment-to-moment feedback about muscle tension, range, and strength</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 14: THALAMUS AS RELAY STATION
+═══════════════════════════════════════════ -->
+<div class="section s-purple" id="thalamus">
+  <div class="section-header">
+    <div class="section-icon">📡</div>
+    <div>
+      <div class="section-title">The Thalamus — Central Relay Station</div>
+      <div class="section-sub">Meeting 8 · Thalamic Nuclei · Sensory, Motor &amp; Special Sense Relays</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Overall Thalamic Functions</h3>
+    <ul>
+      <li><strong>Relays</strong> sensory pathways (pain, taste, temperature, audition, vision)</li>
+      <li><strong>Relays</strong> circuits used by cerebellum, basal ganglia, and limbic structures</li>
+      <li><strong>Integrates</strong> sensorimotor information — basal ganglia feedback + cerebellar output before reaching cortex</li>
+      <li><strong>Regulates</strong> cortically mediated speech, language, and cognitive functions</li>
+      <li>Important in cortical arousal and consciousness</li>
+    </ul>
+
+    <h3>Key Thalamic Nuclei</h3>
+    <table class="tbl">
+      <tbody><tr><th>Nucleus</th><th>Abbrev.</th><th>Inputs</th><th>Outputs</th><th>Function</th></tr>
+      <tr><td>Ventral Posterolateral</td><td><strong>VPL</strong></td><td>Medial lemniscus + spinothalamic tracts</td><td>Somatosensory cortex</td><td>Pain/temp/touch from <strong>body</strong>; discriminative touch from body</td></tr>
+      <tr><td>Ventral Posteromedial</td><td><strong>VPM</strong></td><td>Trigeminal lemniscus + trigeminothalamic tract; gustatory inputs</td><td>Somatosensory cortex; gustatory cortex (insula)</td><td>Pain/temp/touch from <strong>face</strong>; taste processing</td></tr>
+      <tr><td>Lateral Geniculate Nucleus</td><td><strong>LGN</strong></td><td>Optic tract</td><td>Primary visual cortex</td><td>Visual processing relay</td></tr>
+      <tr><td>Medial Geniculate Nucleus</td><td><strong>MGN</strong></td><td>Inferior colliculus</td><td>Primary auditory cortex (Heschl's)</td><td>Auditory processing relay</td></tr>
+      <tr><td>Ventral Anterior</td><td><strong>VA</strong></td><td>Basal ganglia (substantia nigra pars reticulata, internal globus pallidus)</td><td>Motor/premotor cortex</td><td>Initiation, inhibition, or excitation of movement</td></tr>
+      <tr><td>Ventral Lateral</td><td><strong>VL</strong></td><td>Basal ganglia + deep cerebellar nuclei</td><td>Motor/premotor cortex</td><td>Balance and coordination of movements; integrates BG + cerebellar output</td></tr>
+    </tbody></table>
+
+    <div class="callout callout-purple">
+      <strong>📌 Thalamus &amp; Speech/Language</strong>
+      The thalamus is not just a passive relay. The VL nucleus integrates cerebellar and basal ganglia output before it reaches motor cortex — thalamic lesions can cause <strong>thalamic aphasia</strong> (reduced verbal output, good repetition, impaired naming) and <strong>dysarthria</strong>. The VPM is the 3rd-order relay for CN V sensory information from the face.
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 15: MOTOR CONTROL & DYSARTHRIA
+═══════════════════════════════════════════ -->
+<div class="section s-gold" id="motor-control">
+  <div class="section-header">
+    <div class="section-icon">🎙️</div>
+    <div>
+      <div class="section-title">Neural Control of Voice &amp; Speech — Motor System</div>
+      <div class="section-sub">Unit 2, Lecture 3 · Four Motor Divisions · Dysarthria Types · Motor Units</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Motor Units — Foundational Concept</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">What is a Motor Unit?</div>
+        <p>A <strong>motor unit</strong> = one LMN axon + all the muscle cells it innervates. When an action potential arrives, ALL cells in that unit contract simultaneously.</p>
+        <p><strong>Motor unit recruitment:</strong> Small units recruited first; firing rate increases for greater force; larger units recruited for maximum force.</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Motor Unit Size Matters for SLP</div>
+        <ul>
+          <li><strong>Extraocular muscles:</strong> ~5 muscle cells/axon — ultra-precise</li>
+          <li><strong>Thyroarytenoid (TA):</strong> ~10 cells — precise phonatory control</li>
+          <li><strong>Cricothyroid (CT):</strong> ~20 cells — precise pitch control</li>
+          <li><strong>Major limb muscles:</strong> 100–2,000+ cells — power, not precision</li>
+        </ul>
+        <p>Small motor units = smooth, precise movement (critical for voice and articulation)</p>
+      </div>
+    </div>
+
+    <h3>Four Major Divisions of the Motor System</h3>
+    <table class="tbl">
+      <tbody><tr><th>Division</th><th>Components</th><th>Lesion → Dysarthria Type</th></tr>
+      <tr><td><strong>1. Final Common Pathway</strong></td><td>LMNs innervating muscles via peripheral nerves (cranial + spinal)</td><td>→ <strong>Flaccid dysarthria</strong></td></tr>
+      <tr><td><strong>2. Direct Activation Pathway</strong></td><td>UMNs of corticospinal + corticobulbar tracts ("pyramidal system")</td><td>→ <strong>Spastic dysarthria</strong> (or flaccid/spastic mixed)</td></tr>
+      <tr><td><strong>3. Indirect Activation Pathway</strong></td><td>Extrapyramidal system (corticoreticular, corticorubral tracts)</td><td>→ Hyperkinetic or spastic components</td></tr>
+      <tr><td><strong>4. Control Circuits</strong></td><td>UMNs ↔ Basal ganglia/Cerebellum ↔ Thalamus ↔ UMNs → LMNs</td><td>→ <strong>Hypokinetic</strong> (BG) or <strong>Ataxic</strong> (Cb) dysarthria</td></tr>
+    </tbody></table>
+
+    <h3>Dysarthria Types — Motor Lesion Correlates</h3>
+    <table class="tbl">
+      <tbody><tr><th>Dysarthria Type</th><th>Lesion Site</th><th>Key Speech Features</th><th>Common Etiologies</th></tr>
+      <tr><td><strong>Flaccid</strong></td><td>LMN / FCP (CNs V, VII, IX, X, XII or spinal for respiration)</td><td>Breathy voice, hypernasality, imprecise consonants, monopitch/monoloud, short phrases</td><td>Bell's palsy, bulbar palsy, ALS (LMN component), GBS</td></tr>
+      <tr><td><strong>Spastic</strong></td><td>Bilateral UMN (direct + indirect activation pathways)</td><td>Strained-strangled voice, hypernasality, slow rate, imprecise consonants, low pitch; pseudobulbar affect</td><td>Bilateral strokes, TBI, MS (severe), CP</td></tr>
+      <tr><td><strong>Mixed Flaccid-Spastic</strong></td><td>Both UMN and LMN</td><td>Combination of above; strained AND breathy</td><td>ALS (most common cause of mixed)</td></tr>
+      <tr><td><strong>Ataxic</strong></td><td>Cerebellum or cerebellar pathways</td><td>Irregular articulatory breakdowns, excess/equal stress, scanning speech, dysrhythmia</td><td>Cerebellar stroke, MS, alcohol, hereditary ataxias</td></tr>
+      <tr><td><strong>Hypokinetic</strong></td><td>Basal ganglia (dopamine loss — Parkinson's)</td><td>Monopitch, monoloud, reduced stress, short rushes, festinating speech, hypophonia</td><td>Parkinson's disease</td></tr>
+      <tr><td><strong>Hyperkinetic</strong></td><td>Basal ganglia (excess/disinhibited movement)</td><td>Involuntary phonatory interruptions, voice arrests, irregular articulatory errors</td><td>Huntington's disease, dystonia, essential tremor</td></tr>
+    </tbody></table>
+
+    <h3>Damage to the Final Common Pathway — Clinical Details</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Neurapraxia vs. Denervation</div>
+        <ul>
+          <li><strong>Neurapraxia</strong> — temporary conduction block (compression, cooling, anesthesia); no denervation; no atrophy; rapid recovery</li>
+          <li><strong>Denervation (axonotmesis/neurotmesis)</strong> — axon loss; fibrillations after ~days; atrophy within weeks; reinnervation at ~0.5–1mm/day; Bell's Palsy 85% full recovery</li>
+          <li><strong>Fasciculations</strong> — visible twitches; sign of axonal degeneration (e.g., ALS); denervated units do NOT fasciculate</li>
+          <li><strong>Fibrillations</strong> — spontaneous muscle fiber contraction after days of denervation; continues until reinnervated or cell death</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Respiratory Support for Speech</div>
+        <ul>
+          <li>Respiratory muscles controlled by spinal nerves (not cranial)</li>
+          <li><strong>Diaphragm:</strong> C3, C4, C5 — "C3, 4, 5 keeps the diaphragm alive"</li>
+          <li>Additional inspiratory muscles: external intercostals, SCM, scalene, pectoralis</li>
+          <li>Forced exhalation: abdominal + internal intercostals</li>
+          <li>Respiratory weakness → reduced loudness, short phrases, prosody deficits</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Direct Activation Pathway — Bilateral vs. Contralateral UMN Control</h3>
+    <div class="callout callout-gold">
+      <strong>⭐ Voice/Speech UMN Control is Mostly Bilateral</strong>
+      This is why a <em>unilateral</em> stroke often spares phonation, swallowing, and palatal function — bilateral UMN input from both hemispheres compensates. EXCEPTIONS: <strong>Hypoglossal muscles (XII) and lower facial muscles (VII)</strong> are contralaterally controlled. Unilateral UMN lesion → contralateral lower face + tongue weakness.
+    </div>
+
+    <div class="quiz-box">
+      <h4>🎯 Motor System Quick Review</h4>
+      <div class="quiz-q"><span class="q-label">Q1.</span> A patient has ALS with both UMN and LMN signs. What dysarthria type is expected?
+        <details><summary>Show answer</summary><p>Mixed flaccid-spastic dysarthria — ALS is the most common cause.</p></details>
+      </div>
+      <div class="quiz-q"><span class="q-label">Q2.</span> Parkinson's disease affects which motor division, and what dysarthria results?
+        <details><summary>Show answer</summary><p>Basal ganglia control circuits (dopamine loss in substantia nigra) → hypokinetic dysarthria: monopitch, monoloud, reduced loudness, festinating rate.</p></details>
+      </div>
+      <div class="quiz-q"><span class="q-label">Q3.</span> Why does a unilateral cortical stroke often NOT cause severe dysphagia?
+        <details><summary>Show answer</summary><p>Pharyngeal/laryngeal/palatal muscles (CN IX, X) receive bilateral UMN input — the intact contralateral hemisphere compensates.</p></details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 16: LANGUAGE & THE BRAIN
+═══════════════════════════════════════════ -->
+<div class="section s-blue" id="language-brain">
+  <div class="section-header">
+    <div class="section-icon">💬</div>
+    <div>
+      <div class="section-title">Language &amp; the Brain — Neural Architecture</div>
+      <div class="section-sub">Meetings 11 &amp; 12 · Wernicke-Geschwind · Dual-Stream · Psycholinguistics · Reading · Neuroimaging</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Psycholinguistic Models of Language Production</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Dell's Interactive Activation Model</div>
+        <p>Lexical access = <strong>spreading activation</strong> through levels:</p>
+        <ol style="font-size:13.5px; padding-left:16px;">
+          <li><strong>Concept level</strong> — semantic features activated (fur, 4 legs, meows…)</li>
+          <li><strong>Lemma level</strong> — word as syntactic entity (noun/verb class, grammatical role)</li>
+          <li><strong>Lexeme level</strong> — phonological and morphological form</li>
+        </ol>
+        <p>Activation spreads <em>interactively</em> between levels (not strictly serial).</p>
+      </div>
+      <div class="card">
+        <div class="card-title">Word Production Speed</div>
+        <ul>
+          <li>2–3 words/second in fluent conversation</li>
+          <li>4 syllables/second; 10–12 phonemes/second</li>
+          <li>Adult mental lexicon: 50,000–100,000 words</li>
+          <li>Errors only ~2 per 1,000 words (remarkably low!)</li>
+          <li>Semantic errors preserve grammatical category 99.7% of the time</li>
+          <li>Phonological errors stay within the same phrase 87% of the time</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Neuroimaging Methods for Language Research</h3>
+    <table class="tbl">
+      <tbody><tr><th>Method</th><th>Mechanism</th><th>Pros</th><th>Cons</th></tr>
+      <tr><td><strong>CT</strong></td><td>Series of X-rays; measures tissue density</td><td>Fast (5–10 min); cheap; good for hemorrhage; large patients</td><td>Radiation; lower resolution; misses acute infarcts</td></tr>
+      <tr><td><strong>MRI</strong></td><td>Intense magnetic field; tissue water signals</td><td>High resolution; excellent detail; no radiation; detects small lesions</td><td>Expensive; ~45 min; metal contraindicated; claustrophobia</td></tr>
+      <tr><td><strong>fMRI</strong></td><td>BOLD signal (oxygenated blood flow) during tasks</td><td>Maps brain function; paired with behavioral tasks</td><td>Seconds-level temporal resolution (slow); expensive</td></tr>
+      <tr><td><strong>EEG/ERPs</strong></td><td>Electrical activity from scalp electrodes</td><td>Millisecond temporal resolution; captures processing in real time</td><td>Poor spatial resolution</td></tr>
+      <tr><td><strong>MEG</strong></td><td>Magnetic fields from brain currents</td><td>Very high temporal resolution; better spatial than EEG</td><td>Expensive; not widely available</td></tr>
+      <tr><td><strong>DTI</strong></td><td>MRI-based; maps water diffusion in white matter</td><td>Visualizes white matter tracts/structural connectivity</td><td>Indirect measure of connectivity</td></tr>
+    </tbody></table>
+
+    <h3>Wernicke-Geschwind Model (Classical)</h3>
+    <p>19th century neurobiological model. <strong>7 Key Components:</strong> Wernicke's area · Arcuate fasciculus · Broca's area · Angular gyrus · Primary auditory cortex · Primary visual cortex · Primary motor cortex.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-title">🎧 Listening (Auditory Comprehension)</div>
+        <ol style="font-size:13px; padding-left:16px;">
+          <li>Sound → cochlea → auditory nerve → cochlear nuclei</li>
+          <li>Multi-neuron pathway → superior olive (binaural; sound localization)</li>
+          <li>→ Inferior colliculus → <strong>MGN of thalamus</strong></li>
+          <li>→ <strong>Primary auditory cortex (Heschl's gyrus)</strong> — acoustic-phonological analysis; within 100ms, brain determines speech vs. non-speech; bilateral with LH dominance</li>
+          <li>→ <strong>Wernicke's area (STG)</strong> — lexical-semantic access; word meaning extraction</li>
+        </ol>
+      </div>
+      <div class="card">
+        <div class="card-title">🗣️ Speaking (Verbal Production)</div>
+        <ol style="font-size:13px; padding-left:16px;">
+          <li>Word meaning processed in <strong>Wernicke's area</strong> (temporal lobe)</li>
+          <li>L MTG: semantically-driven selection of lexical item</li>
+          <li>Posterior MTG + Wernicke's: lexical retrieval from phonological store</li>
+          <li>Meaning sent via <strong>arcuate fasciculus</strong> → <strong>Broca's area (IFG)</strong></li>
+          <li>Broca's/IFG: morpheme assembly, motor plan formulation (phonology, syntax, semantics)</li>
+          <li>Motor plan → <strong>primary motor strip + supplementary motor area</strong> → articulation</li>
+        </ol>
+      </div>
+      <div class="card">
+        <div class="card-title">📖 Reading/Picture Naming</div>
+        <ol style="font-size:13px; padding-left:16px;">
+          <li>Visual input → <strong>primary visual cortex</strong></li>
+          <li>Graphemes processed by <strong>angular gyrus</strong> (print-to-sound conversion)</li>
+          <li>→ <strong>Wernicke's area</strong> for meaning</li>
+          <li>If reading aloud → arcuate fasciculus → Broca's area</li>
+          <li>→ Primary motor strip for execution</li>
+        </ol>
+      </div>
+    </div>
+
+    <h3>Dual-Stream Model (Hickok &amp; Poeppel, 2007)</h3>
+    <p>Modern model extending beyond Wernicke-Geschwind. Language processing involves two parallel processing streams:</p>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">🔽 Ventral Stream — "WHAT"</div>
+        <p>Maps sound → meaning. Acoustic speech input → conceptual/semantic representations.</p>
+        <ul>
+          <li><strong>Bilateral</strong> with mild LH dominance</li>
+          <li>Key regions: <strong>Middle temporal gyrus (MTG), Inferior temporal gyrus (ITG)</strong></li>
+          <li>Higher-level language comprehension</li>
+          <li>Bilateral damage → speech deafness</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent1)">🔼 Dorsal Stream — "WHERE/HOW"</div>
+        <p>Sensory-motor mapping of sound → articulation.</p>
+        <ul>
+          <li><strong>Highly left lateralized</strong></li>
+          <li>Sensorimotor interface: <strong>Area Spt</strong> (Sylvian Parietal Temporal — left parieto-temporal boundary)</li>
+          <li>Articulatory network: <strong>Left anterior insula, Left posterior IFG, Left premotor cortex</strong></li>
+          <li>Involved in: pseudoword repetition, sublexical repetition, syllable discrimination</li>
+          <li>Unilateral lesions → impaired speech production AND perception</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>The Inferior Frontal Gyrus (IFG) — Beyond "Broca's Area"</h3>
+    <div class="card">
+      <div class="card-title">IFG Has Three Parts — All Involved in Language</div>
+      <div class="two-col" style="margin-top:8px">
+        <div>
+          <ul>
+            <li><strong>Pars opercularis (BA 44)</strong> — classically Broca's area; phonological processing, motor planning</li>
+            <li><strong>Pars triangularis (BA 45)</strong> — classically Broca's area; semantic/syntactic processing</li>
+            <li><strong>Pars orbitalis (BA 47)</strong> — semantic processing, lexical selection</li>
+          </ul>
+        </div>
+        <div>
+          <p>The entire IFG <strong>formulates a plan</strong> integrating phonology, syntax, and semantics — then sends it to motor cortex + SMA for execution.</p>
+          <p>Messages: IFG → primary motor cortex + supplementary motor areas.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>Hemispheric Specialization for Language</h3>
+    <table class="tbl">
+      <tbody><tr><th>Left Hemisphere</th><th>Right Hemisphere</th></tr>
+      <tr><td>Articulating language</td><td>Recognizing tone/prosody</td></tr>
+      <tr><td>Comprehending language (primarily)</td><td>Rhythm, stress, intonation</td></tr>
+      <tr><td>Word recognition</td><td>Recognizing the speaker</td></tr>
+      <tr><td>Phonological processing</td><td>Recognizing gestures</td></tr>
+      <tr><td>Sequential/analytic processing</td><td>Holistic/contextual processing; discourse-level meaning</td></tr>
+    </tbody></table>
+
+    <h3>Additional Language-Supporting Regions</h3>
+    <table class="tbl">
+      <tbody><tr><th>Region</th><th>Key Roles</th></tr>
+      <tr><td><strong>Angular Gyrus</strong> (IPL, BA 39)</td><td>Conceptual integration (semantic processing); memory retrieval; spatial cognition; theory of mind; cross-modal integration (sight-to-sound reading); possibly metaphor comprehension</td></tr>
+      <tr><td><strong>Supramarginal Gyrus</strong> (IPL, BA 40)</td><td>Links words with meanings (with angular gyrus); phonological awareness; RH may relate to empathy</td></tr>
+      <tr><td><strong>Dorsolateral PFC (DLPFC)</strong></td><td>Executive control over language: selecting correct target, turn-taking; working memory; cognitive flexibility; phonological awareness development; underactive in schizophrenia</td></tr>
+      <tr><td><strong>Insula</strong></td><td>Gustatory cortex; motor planning for speech (left anterior insula); articulation</td></tr>
+    </tbody></table>
+
+    <h3>Key White Matter Tracts for Language</h3>
+    <table class="tbl">
+      <tbody><tr><th>Tract</th><th>Connects</th><th>Function / Lesion</th></tr>
+      <tr><td><strong>Arcuate Fasciculus</strong> (superior longitudinal fasciculus)</td><td>Broca's area ↔ Wernicke's area</td><td>Phonological loop; repetition. Lesion → conduction aphasia (impaired repetition)</td></tr>
+      <tr><td><strong>Uncinate Fasciculus</strong></td><td>Anterior temporal lobe ↔ IFG + lower frontal lobe</td><td>Semantic processing; naming; memory for words</td></tr>
+      <tr><td><strong>Inferior Longitudinal Fasciculus</strong></td><td>Temporal lobe (anterior to posterior) ↔ occipital cortex</td><td>Connects visual and language regions; reading pathway</td></tr>
+    </tbody></table>
+
+    <h3>Neurobiological Bases of Reading — Three LH Systems</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">Inferior Frontal Cortex</div>
+        <p>Verbal working memory, phonological + semantic processing, silent reading, speech planning. Increased activation in dyslexia (may reflect greater effort).</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">Temporoparietal Region</div>
+        <p>Cross-modal integration: sight-to-sound decoding (print → phonology). Critical for pseudowords + low-frequency words. <strong>Reduced activation + gray matter volume in dyslexia.</strong></p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent2)">Occipito-temporal Cortex (VWFA)</div>
+        <p><strong>Visual Word Form Area</strong> — automatic visual processing of word strings. "Reading by sight." Reduced activation in dyslexia.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-blue">
+      <strong>📌 Dyslexia — Neurobiological Perspective</strong>
+      Reduced activation/gray matter in <strong>left temporoparietal</strong> and <strong>occipito-temporal</strong> regions. Overreliance on <strong>inferior frontal cortex</strong> (more effort required). Additional differences: basic auditory/visual processing, cerebellar involvement (implicit motor difficulties), and phonological awareness deficits. Relevant for SLPs working in schools.
+    </div>
+
+    <h3>Cerebellum and Language</h3>
+    <p>Growing evidence for cerebellar roles in language: possibly evaluates and corrects mismatches in cognitive-linguistic processing. <strong>Cerebellar Cognitive Affective Syndrome</strong> ("dysmetria of thought") — impaired executive function, spatial cognition, linguistic processing, and affective regulation following cerebellar lesions.</p>
+
+    <h3>Language as a Network — Key Principles</h3>
+    <ul>
+      <li>"Language is subserved by <strong>dynamic networks</strong>" — specific regions have identifiable roles whose execution depends on interaction with other regions (Hagoort, 2014)</li>
+      <li>Brain regions are connected <strong>structurally</strong> (white matter tracts) AND <strong>functionally</strong> (correlated activity even without direct connection)</li>
+      <li><strong>Sign language uses the same LH regions</strong> as spoken language — language organization is modality-independent (Emmorey et al., 2011)</li>
+      <li>Reading and writing are tied to language — <strong>deficits are often multi-modal</strong> in aphasia</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 17: NEUROPLASTICITY & MECHANISMS OF THERAPY
+═══════════════════════════════════════════ -->
+<div class="section s-green" id="neuroplasticity">
+  <div class="section-header">
+    <div class="section-icon">🌱</div>
+    <div>
+      <div class="section-title">Neuroplasticity &amp; Mechanisms of Therapy</div>
+      <div class="section-sub">Meeting 12 · Brain Development · Plasticity Types · Aphasia Recovery · Treatment Evidence</div>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <h3>Brain Development — Neurobiology of Change</h3>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Developing Brain Mechanisms</div>
+        <ul>
+          <li><strong>Synaptogenesis</strong> — formation of new synaptic connections</li>
+          <li><strong>Synaptic pruning</strong> — removal of excess neurons and synapses (experience-driven)</li>
+          <li><strong>Myelination</strong> — myelin sheath formation for improved signal speed (continues into early adulthood)</li>
+          <li><strong>Neurogenesis</strong> — new neuron formation (most neurons produced by mid-gestation; postnatal neurogenesis limited)</li>
+          <li><strong>Brain maturation</strong> — refinement of circuits to coordinate behavior</li>
+          <li>Glial cells (oligodendrocytes, astrocytes) continue production postnatally</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Experience &amp; Development (Greenough et al., 1987)</div>
+        <ul>
+          <li><strong>Experience-expectant development</strong> — brain "expects" certain inputs during critical periods (e.g., visual, language exposure); failure to receive input during critical period can cause lasting deficits</li>
+          <li><strong>Experience-dependent learning</strong> — brain changes in response to individual experiences throughout life; basis for learning and therapy</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Adult Brain Neuroplasticity — Three Mechanisms</h3>
+    <div class="cards">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Neurogenesis</div>
+        <p>Formation of new neurons. In adults: limited to <strong>hippocampus and olfactory bulb</strong>. Function still not fully understood. Most of adult brain cannot form new neurons.</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Neuroregeneration</div>
+        <p>Regrowth/repair via new neurons, axons, synapses, glial cells. Possible in PNS (axons regrow ~0.5–1 mm/day); limited/absent in CNS. Schwann cells support PNS regeneration; oligodendrocytes suppress CNS regrowth.</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Neuroplasticity</div>
+        <p>Brain's capacity to change and adapt through reorganization of neural connections in response to experience or learning. New connections between neurons; strengthening of existing connections.</p>
+        <p>Triggered by: learning, experience, memory formation, <strong>brain damage</strong>.</p>
+      </div>
+    </div>
+
+    <h3>Neuroplasticity at the Synaptic Level</h3>
+    <div class="callout callout-green">
+      <strong>⏱️ Timeline of Neural Change</strong>
+      <ul style="margin-top:6px; padding-left:20px;">
+        <li><strong>Milliseconds–minutes:</strong> Strengthening of connections ("neurons that fire together, wire together" — Hebb, 1949)</li>
+        <li><strong>Hours–days:</strong> Reinforcement changes synapses, ion channels, axons</li>
+        <li><strong>Weeks–months–years:</strong> Long-term changes in neural organization (structural; white matter changes)</li>
+      </ul>
+    </div>
+
+    <p><strong>Synaptic plasticity</strong> = changes in synaptic strength via: (1) changing amount of neurotransmitter released, or (2) changing number of postsynaptic receptors available. Underlies learning and therapy-driven change.</p>
+
+    <h3>Functional Reorganization of Language After Aphasia</h3>
+    <p>The brain can reorganize after damage, which is the neurological basis for speech-language therapy. Two main mechanisms observed:</p>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Regional Equipotentiality / Map Extension</div>
+        <p>Studies show activation of areas <strong>adjacent to the lesion</strong> after therapy. Brain areas near each other may be able to take on functions of damaged neighbors.</p>
+        <p>Referred to as <em>Map Extension</em>.</p>
+        <p>(Heiss et al., 1997; Karbe et al., 1998; Saur et al., 2006)</p>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent3)">Hemispheric Equipotentiality / Homologous Adaptation</div>
+        <p>Studies show activation of <strong>parallel areas in the opposite hemisphere</strong> after therapy (e.g., right IFG activates when left IFG is damaged).</p>
+        <p>Right homologues aren't as efficient (e.g., R-IFG less good at motor planning than L-IFG), but can support function when needed.</p>
+        <p>(Weiller et al., 1995; Thulborn et al., 1999)</p>
+      </div>
+    </div>
+
+    <h3>Treatment Implications from Psycholinguistic Models</h3>
+    <div class="card">
+      <div class="card-title">Complexity Account of Treatment Efficacy (CATE) — Kiran &amp; Thompson, 2003</div>
+      <p>Based on the Dell spreading activation model:</p>
+      <ul>
+        <li>Treating <strong>atypical</strong> category exemplars using feature-based therapy → generalization to untrained typical items (broad spreading activation)</li>
+        <li>Treating <strong>typical</strong> exemplars → improvement on trained items only (narrow activation)</li>
+        <li>Clinical principle: start treatment with more complex/atypical items for broader generalization</li>
+      </ul>
+    </div>
+
+    <h3>Automaticity — Goal of Therapy</h3>
+    <p><strong>Automaticity</strong> = the ability to perform skills without occupying the mind with low-level details; usually results from learning, repetition, and practice. Reduces activation of frontal-executive systems. Relevant for: articulation therapy, fluency, reading, AAC device use.</p>
+    <p><em>"Neurons that fire together, wire together"</em> — repeated activation strengthens synaptic connections over time, making responses more automatic and effortless.</p>
+
+    <div class="quiz-box">
+      <h4>🎯 Neuroplasticity &amp; Language Review</h4>
+      <div class="quiz-q"><span class="q-label">Q1.</span> A patient with Wernicke's aphasia improves after therapy and fMRI shows activation in right superior temporal gyrus. What mechanism explains this?
+        <details><summary>Show answer</summary><p>Hemispheric equipotentiality / Homologous adaptation — the right hemisphere homologue of Wernicke's area is compensating for the damaged left STG.</p></details>
+      </div>
+      <div class="quiz-q"><span class="q-label">Q2.</span> According to the dual-stream model, which stream is most lateralized to the left hemisphere?
+        <details><summary>Show answer</summary><p>The dorsal stream (sensorimotor mapping; articulation) is highly left lateralized. The ventral stream (meaning) is more bilateral.</p></details>
+      </div>
+      <div class="quiz-q"><span class="q-label">Q3.</span> What is the Visual Word Form Area (VWFA) and where is it?
+        <details><summary>Show answer</summary><p>The VWFA is in the left occipito-temporal cortex. It supports automatic visual recognition of word strings (reading "by sight"). It is hypoactivated in dyslexia.</p></details>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end .page -->
+
+<footer>
+  <p>SLP Praxis Neuroanatomy Study Guide · Compiled from lecture slides (Vallila Rohter, PhD CCC-SLP), Blumenfeld's <em>Neuroanatomy Through Clinical Cases</em>, Brain Hemisphere Hat materials, and course lectures on Cranial Nerves, Motor/Sensory Pathways, Language &amp; the Brain, and Neuroplasticity.</p>
+  <p style="margin-top:8px"><span>You've got this. Consistency today = confidence on test day. 🧠✨</span></p>
+</footer>
+
+
+
+</body><div id="aiFabShadowRoot" data-fab-type="react" style="opacity: 1;"><template shadowrootmode="open"><div id="fab-react-root"><div class="fab-root"><div class="acrobat-button-container " style="bottom: 36px;"><div class="acrobat-button " role="button" aria-label="Get summaries and key insights using AI Assistant"><button class="close-btn  "><svg class="close-icon" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><mask id="mask0_8552_7892" maskUnits="userSpaceOnUse" x="0" y="0" width="14" height="14" style="mask-type: alpha;"><path d="M7.82482 7.00034L10.6374 4.18778C10.7893 4.03592 10.7893 3.78969 10.6374 3.63783L10.3625 3.36292C10.2106 3.21106 9.96446 3.21106 9.81255 3.36292L6.99995 6.17548L4.18734 3.36292C4.03543 3.21106 3.78933 3.21106 3.63743 3.36292L3.36247 3.63783C3.21056 3.78969 3.21056 4.03592 3.36247 4.18778L6.17507 7.00034L3.36247 9.81295C3.21056 9.96481 3.21056 10.2111 3.36247 10.3629L3.63743 10.6378C3.78933 10.7897 4.03543 10.7897 4.18734 10.6378L6.99995 7.82526L9.81255 10.6378C9.96446 10.7897 10.2106 10.7897 10.3625 10.6378L10.6374 10.3629C10.7893 10.2111 10.7893 9.96481 10.6374 9.81295L7.82482 7.00034Z" fill="#222222"></path></mask><g mask="url(#mask0_8552_7892)"><rect width="14" height="14"></rect></g></svg><svg class="burger-icon" width="21" height="17" viewBox="0 0 21 17" fill="none" xmlns="http://www.w3.org/2000/svg"><mask id="mask0_12188_28876" maskUnits="userSpaceOnUse" x="3" y="3" width="15" height="14" style="mask-type: alpha;"><path d="M15.1285 12.8008H6.37852C6.08867 12.8008 5.85352 13.0359 5.85352 13.3258C5.85352 13.6156 6.08867 13.8508 6.37852 13.8508H15.1285C15.4184 13.8508 15.6535 13.6156 15.6535 13.3258C15.6535 13.0359 15.4184 12.8008 15.1285 12.8008Z" fill="#292929"></path><path d="M6.37852 6.85078H15.1285C15.4184 6.85078 15.6535 6.61562 15.6535 6.32578C15.6535 6.03594 15.4184 5.80078 15.1285 5.80078H6.37852C6.08867 5.80078 5.85352 6.03594 5.85352 6.32578C5.85352 6.61562 6.08867 6.85078 6.37852 6.85078Z" fill="#292929"></path><path d="M15.1285 9.30078H6.37852C6.08867 9.30078 5.85352 9.53594 5.85352 9.82578C5.85352 10.1156 6.08867 10.3508 6.37852 10.3508H15.1285C15.4184 10.3508 15.6535 10.1156 15.6535 9.82578C15.6535 9.53594 15.4184 9.30078 15.1285 9.30078Z" fill="#292929"></path></mask><g mask="url(#mask0_12188_28876)"><rect x="3.75391" y="3" width="14" height="14" fill="#464646"></rect></g></svg></button><div class="icon-container" role="button" tabindex="0" aria-label="Open AI Assistant"><svg id="ImportedIcons" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" class="fab-svg-icon"><path d="m6.21661,16.39534c-1.35034,2.23499-2.67933,3.64758-3.45616,3.64758-.12795.00539-.25276-.04056-.34667-.12762-.14818-.12483-.21629-.32065-.17758-.5105.14764-.80079,1.68628-1.95576,3.98041-3.00946Zm6.49075-3.19656c-.57993.12528-1.1792.27056-1.78689.43544-.4366.11893-.87951.24862-1.32255.38729.23541-.4949.4515-.98554.6398-1.452.24831-.6159.48156-1.232.69564-1.83456.18831.30354.38304.59839.58195.88207.39375.56092.81787,1.09736,1.19205,1.58176Zm-2.99822-10.63684c.08814-.18001.26644-.29855.46653-.31016.51149,0,.62276.63358.62276,1.1638-.06787,1.25011-.29293,2.48669-.66988,3.68055-.85816-2.33642-.73831-3.97319-.41942-4.53419h.00001Zm9.60883,12.20974c-.13359.4402-.56725.71808-1.023.6555-.15594-.00061-.3112-.02054-.46224-.05933-1.07834-.28263-2.07953-.80363-2.92976-1.5246.71719-.11267,1.44198-.17001,2.16797-.17149.48402-.00813.96771.03017,1.44442.11438.43447.09244.92449.33873.80261.98554Zm1.45515-1.0537c-1.01837-.83309-2.33117-1.21735-3.63802-1.06487-.98482.00983-1.96732.09739-2.93836.26187-.62354-.62512-1.19003-1.30467-1.69272-2.03054-.38314-.54455-.73672-1.10931-1.05923-1.69182.54287-1.57384.85986-3.2167.94151-4.87953,0-1.49369-.57564-3.09087-2.19132-3.09087-.56296.01952-1.07528.33036-1.35261.82066-.68906,1.2165-.41298,3.72002.68705,6.26756-.38306,1.17041-.80046,2.31007-1.31196,3.57265-.43687,1.08123-.93191,2.13803-1.48293,3.16579-1.64775.68213-5.15115,2.33642-5.48494,4.16456-.10306.53569.0783,1.08658.47942,1.45629.39145.35044.90217.53779,1.42737.5236,2.10998,0,4.21366-3.003,5.63044-5.58789.80461-.2816,1.62641-.53671,2.44391-.759.8967-.24407,1.76345-.44427,2.58082-.594,1.39014,1.39224,3.25004,2.21523,5.21531,2.30773,1.36751,0,1.87887-.60942,2.06516-1.122.20733-.5893.08589-1.24438-.3189-1.72019Z" fill="var(--iconRed, #d31510)" fill-rule="evenodd"></path></svg></div></div><div class="draggable-handle "><svg width="14" height="15" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.60039 13.0699C5.26313 13.0699 5.80039 12.5327 5.80039 11.8699C5.80039 11.2072 5.26313 10.6699 4.60039 10.6699C3.93765 10.6699 3.40039 11.2072 3.40039 11.8699C3.40039 12.5327 3.93765 13.0699 4.60039 13.0699Z" fill="#292929"></path><path d="M4.60039 8.27109C5.26313 8.27109 5.80039 7.73384 5.80039 7.07109C5.80039 6.40835 5.26313 5.87109 4.60039 5.87109C3.93765 5.87109 3.40039 6.40835 3.40039 7.07109C3.40039 7.73384 3.93765 8.27109 4.60039 8.27109Z" fill="#292929"></path><path d="M4.60039 3.47031C5.26313 3.47031 5.80039 2.93305 5.80039 2.27031C5.80039 1.60757 5.26313 1.07031 4.60039 1.07031C3.93765 1.07031 3.40039 1.60757 3.40039 2.27031C3.40039 2.93305 3.93765 3.47031 4.60039 3.47031Z" fill="#292929"></path><path d="M9.4002 13.0699C10.0629 13.0699 10.6002 12.5327 10.6002 11.8699C10.6002 11.2072 10.0629 10.6699 9.4002 10.6699C8.73745 10.6699 8.2002 11.2072 8.2002 11.8699C8.2002 12.5327 8.73745 13.0699 9.4002 13.0699Z" fill="#292929"></path><path d="M9.4002 8.27109C10.0629 8.27109 10.6002 7.73384 10.6002 7.07109C10.6002 6.40835 10.0629 5.87109 9.4002 5.87109C8.73745 5.87109 8.2002 6.40835 8.2002 7.07109C8.2002 7.73384 8.73745 8.27109 9.4002 8.27109Z" fill="#292929"></path><path d="M9.4002 3.47031C10.0629 3.47031 10.6002 2.93305 10.6002 2.27031C10.6002 1.60757 10.0629 1.07031 9.4002 1.07031C8.73745 1.07031 8.2002 1.60757 8.2002 2.27031C8.2002 2.93305 8.73745 3.47031 9.4002 3.47031Z" fill="#292929"></path></svg></div></div></div></div><style>
+    .acrobat-button-container {
+        position: fixed;
+        right: 0;
+        bottom: 36px;
+        z-index: 2147483646;
+        visibility: visible !important;
+        pointer-events: all;
+        opacity: 1;
+        display: flex;
+        align-items: center;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+    @media print {
+        .acrobat-button-container {
+            display: none !important;
+        }
+    }
+
+    .acrobat-button {
+        position: relative;
+        background: white;
+        display: flex;
+        align-items: center;
+        pointer-events: all;
+        touch-action: none;
+        box-shadow: 0px 2px 8px 0px #00000029;
+        height: 34px;
+        width: 34px;
+        border: 1px solid transparent;
+        background-clip: padding-box, border-box;
+        background-origin: border-box;
+        background-image: linear-gradient(white, white),
+                        linear-gradient(95.85deg, #D73220 0%, #D92361 33%, #7155FA 100%);
+        border-radius: 18px;
+        justify-content: right;
+        margin-right: var(--fab-margin-right, 28px);
+        overflow: hidden;
+    }
+
+    .acrobat-button-container-transparent {
+        opacity: 0.4 !important;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+    .acrobat-button-container-transparent:hover,
+    .acrobat-button-container-transparent:focus,
+    .acrobat-button-container-transparent:active {
+        opacity: 1;
+    }
+
+    .acrobat-button > svg {
+        flex-shrink: 0;
+        margin: 4px 5px 5px 5px;
+        width: 22px;
+        height: 22px;
+        pointer-events: none;
+        fill: #b40000;
+    }
+    .acrobat-button:has(.close-btn.open),
+    .expand-acrobat-button {
+        width: 64px;
+    }
+
+    .disabled {
+        background: #B1B1B1;
+    }
+
+    .tooltip-text {
+        width: 160px;
+        visibility: hidden;
+        opacity: 0;
+        background-color: #FFFFFF;
+        color: #292929;
+        border-radius: 7px;
+        padding: 4px 1px 5px 9px;
+        position: absolute;
+        z-index: 1;
+        right: 100%;
+        top: 50%;
+        transform: translateY(-50%);
+        margin-right: 10px;
+        transition: opacity 0.3s, visibility 0s linear 2s;
+        font-size: 12px;
+        line-height: 15px;
+        font-family: 'adobe-clean', Adobe Clean, sans-serif;
+        filter: drop-shadow(0px 1px 6px rgba(0, 0, 0, 0.12));
+    }
+
+    .tooltip-text::after {
+       content: '';
+       position: absolute;
+       top: 50%;
+       left: 100%;
+       transform: translateY(-50%);
+       border-width: 6px;
+       border-style: solid;
+       border-color: transparent transparent transparent #fff;
+    }
+
+    .show-tooltip {
+        visibility: visible;
+        opacity: 1;
+        line-height: 1.5;
+        font-family: 'adobe-clean', Adobe Clean, sans-serif;
+        transition: opacity 0.3s;
+        transition-delay: 500ms;
+    }
+
+    .close-btn {
+        position: relative;
+        display: none;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .close-btn svg {
+        fill: #464646;
+    }
+
+    .close-btn.showCloseButton {
+        opacity: 1;
+        display: flex;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+        padding: 2px;
+    }
+
+    .fab-view-settings-dialog {
+        display: none;
+        position: absolute;
+        bottom: 40px;
+        z-index: 1;
+    }
+
+    .close-btn:hover {
+        background: #E6E6E6;
+        border-radius: 50%; /* Keep original circular hover */
+        cursor: pointer;
+    }
+
+    .fab-view-settings-dialog.showDialog {
+        display: block;
+    }
+    .close-btn .burger-icon {
+        display: inline;
+        margin-bottom: 2px;
+    }
+    .close-btn .close-icon {
+        display: none;
+    }
+    .close-btn.open .burger-icon {
+        display: none;
+    }
+    .close-btn.open .close-icon {
+        display: inline;
+    }
+    .tooltip-text .tooltip-text-content {
+        font-weight: bold;
+    }
+    .tooltip-text .tooltip-sub-text-text {
+        font-style: italic;
+        font-size: 11px;
+    }
+
+    /* Icon container styles - replaces iframe */
+    .icon-container {
+        width: 33px;
+        height: 34px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: grab;
+        pointer-events: all;
+        flex-shrink: 0;
+        background: transparent;
+        border: none;
+    }
+
+    .icon-container:active {
+        cursor: grabbing;
+    }
+
+    .fab-svg-icon {
+        width: 22px;
+        height: 22px;
+        padding: 5px 5px 5px 6px;
+        pointer-events: none;
+        fill: #b40000;
+    }
+
+    .draggable-handle {
+        display: none;
+        position: absolute;
+        right: var(--drag-handle-right, 12px);
+        cursor: grab;
+    }
+    .draggable-handle-visible {
+        display: flex;
+    }
+
+    /* Font face declarations - for proper font loading in Shadow DOM */
+    @font-face {
+        font-family: 'adobe-clean';
+        font-weight: 400;
+        src: url('chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/browser/css/fonts/AdobeClean-Regular.otf') format('opentype');
+    }
+    @font-face {
+        font-family: 'adobe-clean';
+        font-weight: 700;
+        src: url('chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/browser/css/fonts/AdobeClean-Bold.otf') format('opentype');
+    }
+    @font-face {
+        font-family: 'AdobeClean-Regular';
+        src: url('chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/browser/css/fonts/AdobeClean-Regular.otf') format('opentype');
+    }
+    @font-face {
+        font-family: 'AdobeClean-Bold';
+        src: url('chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/browser/css/fonts/AdobeClean-Bold.otf') format('opentype');
+    }
+    body {
+        font-family: 'AdobeClean-Regular', adobe-clean, "Adobe Clean", sans-serif;
+    }
+
+    .dialog-container {
+        width: 166px;
+        background-color: #ffffff;
+        border-radius: 4px;
+        border: 1px solid #B1B1B1;
+        box-shadow: 0px 1px 4px 0px #00000026;
+        z-index: 1000;
+        padding: 4px;
+        position: relative;
+        margin: 4px 0px;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .menu .menu_item {
+        cursor: pointer;
+        font-family: 'AdobeClean-Regular', adobe-clean, "Adobe Clean", sans-serif;
+        align-content: center;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 18.2px;
+        text-align: left;
+        color: #222222;
+        padding: 0px 12px;
+        height: 32px;
+        width: 140px;
+    }
+
+    .menu .menu_item:hover {
+        background-color: #eaeaea;
+    }
+
+    .preferences {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 18.2px;
+        text-align: left;
+        color: #464646;
+    }
+
+    .divider {
+        border-top: 1px solid #E6E6E6;
+    }
+
+    /* React-specific wrappers - minimal */
+    .fab-root {
+        font-family: 'adobe-clean', Adobe Clean, sans-serif;
+    }
+
+    button.close-btn {
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 10; /* Ensure clickable above all other elements */
+        pointer-events: auto;
+    }
+
+    /* FAB Action Pills - From Figma Design */
+    .fab-pills-container {
+        position: absolute;
+        bottom: 42px; /* FAB height (34px) + gap (8px) = 42px */
+        right: var(--fab-margin-right, 28px);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-end;
+        width: 142px;
+        z-index: 1;
+    }
+
+    .fab-pills-container.pills-below {
+        bottom: auto;
+        top: 42px; /* Same gap when positioned below */
+    }
+
+    /* Extend hover area using ::after pseudo-element - doesn't affect visual layout */
+    .fab-pills-container::after {
+        content: '';
+        position: absolute;
+        top: 100%; /* Start right after the pills content */
+        left: 0;
+        right: 0;
+        height: 8px;
+        background: transparent;
+        pointer-events: auto;
+    }
+
+    .fab-pills-container.pills-below::after {
+        top: auto;
+        bottom: 100%; /* Start right before the pills when positioned below */
+    }
+
+    /* FTE Header - First Time Experience (56px with close button) */
+    .fab-fte-header {
+        position: relative;
+        width: 142px;
+        min-height: 56px;
+        background: #FFFFFF;
+        border-radius: 12px;
+        box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08), 0px 2px 6px 0px rgba(0, 0, 0, 0.04), 0px 0px 2px 0px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+    }
+
+    .fab-fte-background {
+        position: absolute;
+        left: -13px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 183.33px;
+        height: 126.82px;
+        background: url('chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/browser/images/fab-header-background.svg') no-repeat center;
+        background-size: cover;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .fab-fte-close {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 24px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 2;
+        color: #222222;
+        padding: 0;
+    }
+
+    .fab-fte-close:hover {
+        background: rgba(0, 0, 0, 0.05);
+        border-radius: 12px;
+    }
+
+    .fab-fte-close svg {
+        width: 8px;
+        height: 8px;
+    }
+
+    .fab-fte-text {
+        position: relative;
+        width: 102px;
+        font-family: 'AdobeClean-Bold', adobe-clean, sans-serif;
+        font-weight: 400; /* Use Bold font file directly, not synthetic bold */
+        font-size: 12px;
+        line-height: 16px;
+        color: #222222; /* Figma spec color */
+        z-index: 1;
+        white-space: normal;
+        word-wrap: break-word;
+        margin-left: 16px;
+        margin-right: auto;
+        box-sizing: border-box;
+        -webkit-font-smoothing: subpixel-antialiased; /* Better font rendering */
+        -moz-osx-font-smoothing: auto;
+    }
+
+    /* Hover Header - Normal state (24px without close button) */
+    .fab-hover-header {
+        position: relative;
+        width: 142px;
+        min-height: 24px;
+        background: #FFFFFF; /* White background to show the colorful SVG and text */
+        border-radius: 12px;
+        box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08), 0px 2px 6px 0px rgba(0, 0, 0, 0.04), 0px 0px 2px 0px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .fab-hover-background {
+        position: absolute;
+        left: -27px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 212.63px;
+        height: 147.09px;
+        background: url('chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/browser/images/fab-header-background.svg') no-repeat center;
+        background-size: cover;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .fab-hover-text {
+        position: relative;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'AdobeClean-Bold', adobe-clean, sans-serif;
+        font-weight: 400; /* Use Bold font file directly, not synthetic bold */
+        font-size: 12px;
+        line-height: 15px;
+        color: #222222; /* Figma spec color */
+        z-index: 1;
+        white-space: normal;
+        padding: 4px 9px;
+        box-sizing: border-box;
+        -webkit-font-smoothing: subpixel-antialiased; /* Better font rendering */
+        -moz-osx-font-smoothing: auto;
+    }
+
+    /* Individual Pill Buttons */
+    .fab-pill-button {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+        width: 142px;
+        min-height: 24px; /* Min height, allows growth with content */
+        background: #FFFFFF;
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08), 0px 2px 6px 0px rgba(0, 0, 0, 0.04), 0px 0px 2px 0px rgba(0, 0, 0, 0.12);
+        cursor: pointer;
+        padding: 0;
+        transition: background 0.2s ease;
+        overflow: visible;
+    }
+
+    .fab-pill-button:hover {
+        background: #D5D5D5;
+    }
+
+    .fab-pill-button:hover .fab-pill-label,
+    .fab-pill-button:hover .fab-pill-icon {
+        color: #000000; /* Hover state color from Figma Alias/content/neutral/hover */
+    }
+
+    .fab-pill-button:active {
+        background: #F4F4F4;
+    }
+
+    .fab-pill-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 4px 7px 4px 10px; /* Exact Figma specs: top right bottom left */
+        flex-shrink: 0;
+        box-sizing: border-box;
+    }
+
+    .fab-pill-icon img {
+        width: 16px;
+        height: 16px;
+        display: block;
+        flex-shrink: 0;
+        /* SVG icons with currentColor fill will inherit color from parent */
+        filter: brightness(0) saturate(100%) invert(13%) sepia(0%) saturate(0%) hue-rotate(196deg) brightness(97%) contrast(97%); /* #222222 */
+    }
+
+    .fab-pill-button:hover .fab-pill-icon img {
+        filter: brightness(0) saturate(100%); /* #000000 on hover */
+    }
+
+    .fab-pill-label {
+        display: flex;
+        align-items: center;
+        font-family: 'AdobeClean-Bold', adobe-clean, sans-serif;
+        font-weight: 400; /* Use Bold font file directly, not synthetic bold */
+        font-size: 12px;
+        line-height: 15px; /* 1.252 * 12px = 15.024px */
+        color: #222222; /* Default text color from Figma Alias/content/neutral/default */
+        padding: 4px 9px 5px 0; /* Reduced right padding to prevent wrapping */
+        text-align: left;
+        white-space: normal; /* Allow text wrapping for multi-line content */
+        box-sizing: border-box;
+        flex: 1;
+        overflow: visible;
+        -webkit-font-smoothing: subpixel-antialiased; /* Better font rendering */
+        -moz-osx-font-smoothing: auto;
+    }
+</style></template></div></html>
